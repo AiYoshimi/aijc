@@ -1,6 +1,461 @@
 {
- "updated": "2026-12-22T20:59:14.280Z",
+ "updated": "2026-12-22T22:25:45.650Z",
  "papers": [
+  {
+   "id": "43204498",
+   "j": "Blood",
+   "d": "2026-12-17",
+   "en": "Memory CD4+ T cells recognize divergent HLA-DP immunopeptidomes and contribute to leukemia control after allogeneic HCT",
+   "au": "Kittisares K, et al.",
+   "a": "2026-12-23",
+   "tag": "移植",
+   "ja": "メモリーCD4+T細胞はHLA-DPの違いを認識し移植後の白血病制御に関わる",
+   "one": "HLA-DPのIPDが高いと、メモリーCD4+T細胞の同種反応は強い",
+   "s": [
+    "移植後の同種反応の主役はナイーブT細胞(TN)とされ、メモリーT細胞(TM)の役割ははっきりしない。著者らは、CD4+ TNとTMの寄与が、患者とドナーのHLA-DPが提示するペプチド群の隔たり(IPD)の程度で変わると仮説を立てた。",
+    "健常ドナーの細胞で、HLA-DMの有無とIPDの高低によるCD4+ TMの同種反応を比べた。さらに、非血縁移植患者19例の移植1か月後のドナー由来CD4+ TMと、TN除去移植の臨床試験59例の転帰を調べた。",
+    "HLA-DM存在下のCD4+ TMの反応は、低IPDで5.1±6.8%、高IPDで33.4±22.3%だった(p<0.001、N=34)。低IPDでも、HLA-DMがないと反応は3.9±4.4%から36.3±15.1%に増えた(p<0.001、N=13)。TN除去移植の3年無再発生存率は高IPD群100%、低IPD群62%で(p=0.02)、GVHDの頻度は同程度だった。",
+    "高IPDのHLA-DPを認識するCD4+ TMが、移植後の白血病制御に関わることを支持する結果である。"
+   ],
+   "mean": "TN除去移植でも、HLA-DPのIPDが高ければTMによる抗白血病効果が保たれる可能性がある。IPDはドナー選択や細胞療法の設計を考える手がかりになりうるが、有用性の検証はこれからである。",
+   "w": "臨床データは59例と少なく、IPDの高低による比較は関連を示すにとどまり、因果は示さない。抄録には年齢や疾患の内訳、各群の例数、交絡の調整の記載がなく、小児に当てはまるかは判断できない。",
+   "c": [
+    [
+     "are considered the main mediators of",
+     "~の主な担い手と考えられている",
+     "be considered the main mediator of ~",
+     "Donor T cells are considered the main mediators of acute GVHD."
+    ],
+    [
+     "is more nuanced",
+     "より複雑で一概には言えない",
+     "be more nuanced",
+     "The role of MRD in this subgroup is more nuanced."
+    ],
+    [
+     "We hypothesized that",
+     "~という仮説を立てた",
+     "hypothesize that ~",
+     "We hypothesized that early immune recovery would be associated with fewer relapses."
+    ],
+    [
+     "might vary according to",
+     "~によって異なる可能性がある",
+     "might vary according to ~",
+     "The risk of late effects might vary according to age at treatment."
+    ],
+    [
+     "with similar incidences of",
+     "~の発生頻度は同程度で",
+     "with similar incidences of ~",
+     "Survival was better in the new cohort, with similar incidences of severe infection."
+    ],
+    [
+     "These findings support a role for",
+     "これらの結果は~の関与を支持する",
+     "support a role for ~",
+     "These findings support a role for NK cells in preventing early relapse."
+    ]
+   ]
+  },
+  {
+   "id": "43204462",
+   "j": "Blood",
+   "d": "2026-12-17",
+   "en": "Menin-Inhibition Induces CLEC12A Expression and Sensitizes AML to CAR Cell Therapy",
+   "au": "Rausch J, et al.",
+   "a": "2026-12-23",
+   "tag": "AML",
+   "ja": "メニン阻害薬がCLEC12Aを誘導しAMLのCAR-T感受性を高める",
+   "one": "メニン阻害でCLEC12Aが均一に発現し、CAR-Tの効果が前臨床で増強した。",
+   "s": [
+    "メニン阻害薬はKMT2A再構成およびNPM1変異AMLに対する選択的治療として承認され、併用療法への関心が高まっている。一方、AMLに対するCAR細胞療法はまだ確立していない。",
+    "メニン阻害によるAML細胞のCLEC12A(CLL-1)発現の変化と、T細胞・NK細胞への影響を調べた。第二世代のCLEC12A標的CAR-T細胞を作製し、併用効果をin vitroと異種移植モデルで各単独療法と比較した。",
+    "メニン阻害により、KMT2A再構成およびNPM1変異AMLでCLEC12Aが強く均一に発現した。T細胞・NK細胞の生存、表現型、エフェクター機能は損なわれなかった。併用は各単独療法より抗白血病効果が高く、in vivoで病勢制御を改善し、生存を有意に延長した(抄録に具体的な数値の記載はない)。",
+    "メニン阻害薬は免疫エフェクター細胞の機能を損なわずにCLEC12A発現を誘導し、この2病型のAMLでCLEC12A標的CAR-T細胞への感受性を高める。"
+   ],
+   "mean": "標的抗原の発現を薬剤で高めてからCAR-Tで狙うという併用戦略の前臨床的な根拠となる。メニン阻害薬は承認済みで、CLEC12A標的CARも臨床評価中のため、著者らは臨床試験に移しやすいとしている。",
+   "w": "in vitroと異種移植モデルの前臨床研究であり、患者での有効性と安全性は示されていない。小児検体の有無、正常骨髄系細胞への毒性、効果量は抄録に記載がなく、対象の2病型以外のAMLに当てはまるかも不明である。",
+   "c": [
+    [
+     "have emerged as",
+     "~として台頭してきた",
+     "emerge as ~",
+     "Bispecific antibodies have emerged as a promising option for children with relapsed leukemia."
+    ],
+    [
+     "have not yet been successfully established",
+     "まだ十分に確立されていない",
+     "have not yet been successfully established",
+     "Reliable biomarkers for late cardiotoxicity have not yet been successfully established in survivors."
+    ],
+    [
+     "compared with either monotherapy",
+     "いずれの単独療法と比べても",
+     "compared with either monotherapy",
+     "The combination produced deeper responses compared with either monotherapy in our relapse model."
+    ],
+    [
+     "These findings indicate that",
+     "これらの知見は~であることを示している",
+     "these findings indicate that ~",
+     "These findings indicate that early MRD testing can help guide treatment decisions."
+    ],
+    [
+     "without compromising",
+     "~を損なうことなく",
+     "without compromising ~",
+     "We aim to reduce anthracycline exposure without compromising survival."
+    ],
+    [
+     "are already being evaluated clinically",
+     "すでに臨床で評価されている",
+     "be already being evaluated clinically",
+     "Several targeted agents are already being evaluated clinically in children with solid tumors."
+    ]
+   ],
+   "k": 1
+  },
+  {
+   "id": "43199583",
+   "j": "Nature",
+   "d": "2026-12-16",
+   "en": "CAR-DC1s drive polyclonal neoantigen-specific immunity",
+   "au": "Namen S, et al.",
+   "a": "2026-12-23",
+   "tag": "固形腫瘍",
+   "ja": "CAR搭載DC1が多クローン性のネオ抗原特異的免疫を誘導",
+   "one": "ナノボディ型CARを載せたDC1が、マウス肉腫で完全拒絶と持続的な免疫記憶を誘導した。",
+   "s": [
+    "CAR細胞療法は単一抗原を狙うことが多く、腫瘍の逃避を招きやすい。DC1は多様なT細胞をクロスプライミングできるが、自己由来の腫瘍では強い活性化に必要な病原体由来シグナルを欠き、CARを表面に安定して高発現させることも難しかった。",
+    "抗体断片を単一ドメインのナノボディに置き換え、TLR4由来の要素を最適化したCARをDC1に導入した。不均一な同系肉腫モデルで効果を調べ、免疫ペプチドームの質量分析、テトラマー染色、単一細胞RNA/TCR解析、養子移入で機序を検討した。",
+    "ナノボディ化によりDC1でもCARの高密度な表面発現が得られ、活性化、抗原の取り込み、内因性抗原のクロスプレゼンテーションが著明に増強した。肉腫モデルでは腫瘍の完全拒絶と持続的な記憶を誘導した。新たにプライミングされたT細胞は幹細胞様の転写プログラムを示し、多クローン性の腫瘍特異的レパートリーが拡大した。抄録に具体的な数値の記載はない。",
+    "CAR-DC1は、内因性ネオ抗原に対する抗腫瘍免疫の質と幅を生体内で変えうる。"
+   ],
+   "mean": "抗原が不均一な固形腫瘍で、単一抗原を狙うCAR療法の弱点を補う戦略の候補となる。現時点では前臨床の概念実証であり、診療を変える段階ではない。",
+   "w": "効果は同系肉腫モデルでの結果であり、抄録にヒトでの有効性や安全性、小児腫瘍に関するデータはない。動物数、効果の割合、毒性、CARの標的抗原も抄録からは分からない。",
+   "c": [
+    [
+     "have been hindered in part by",
+     "~によって一部妨げられている",
+     "be hindered in part by ~",
+     "Enrollment was hindered in part by the rarity of the disease."
+    ],
+    [
+     "Here we show that",
+     "本研究では~を示す",
+     "Here we show that ~",
+     "Here we show that early MRD clearance is associated with better survival in infants."
+    ],
+    [
+     "overcomes this DC1-specific constraint",
+     "~の制約を克服する",
+     "overcome ~ constraint",
+     "A central review system may overcome this resource constraint in smaller hospitals."
+    ],
+    [
+     "By systematically optimizing",
+     "~を系統的に最適化することで",
+     "by systematically optimizing ~",
+     "By systematically optimizing supportive care, we reduced infection-related deaths during induction."
+    ],
+    [
+     "lack the pathogen-derived signals required for",
+     "~に必要な…を欠く",
+     "lack the ~ required for ...",
+     "Many centers lack the equipment required for rapid MRD testing."
+    ]
+   ],
+   "k": 1
+  },
+  {
+   "id": "43185811",
+   "j": "Blood",
+   "d": "2026-12-14",
+   "en": "CXCR4 blockade suppresses progression of primary T-cell acute lymphoblastic leukemia",
+   "au": "Gower M, et al.",
+   "a": "2026-12-23",
+   "tag": "ALL",
+   "ja": "CXCR4阻害はT-ALLのPDXモデルで白血病の進行を抑える",
+   "one": "抗CXCR4抗体が初発・再発T-ALLのPDXマウスの生存を延長した前臨床研究",
+   "s": [
+    "T-ALLは分子サブタイプが多様で、使える標的治療や免疫療法が乏しい。マウスモデルでは、芽球のCXCR4と血管内皮由来のCXCL12がT-ALLの生存と進行に必須と示されていた。",
+    "初代T-ALL検体の免疫表現型解析で、分子サブタイプ別にCXCR4の発現を評価した。CRISPR-Cas9によるCXCR4欠損PDXと、完全ヒト化抗CXCR4抗体ulocuplumab(MDX1338)を投与したPDXで効果を調べ、臍帯血由来造血幹・前駆細胞との共生着モデルとex vivoの分子解析も行った。",
+    "CXCR4の欠損により、生体内での白血病の進行が遅れた。MDX1338は初発・再発いずれのPDXモデルでも生存を有意に延長し、臍帯血由来造血幹・前駆細胞よりT-ALL細胞に強く作用した。ex vivoでは、シンバスタチンによるコレステロール代謝阻害が抗体による細胞死を増強した。抄録に具体的な数値の記載はない。",
+    "ヒトT-ALLの治療にMDX1338を用いる前臨床的な根拠が示された。"
+   ],
+   "mean": "CXCR4は、再発例を含むT-ALLの治療標的候補である。正常造血への影響が相対的に小さい可能性はあるが、現時点で診療を変える根拠にはならない。",
+   "w": "PDXマウスとex vivoの研究であり、患者での有効性と安全性は示されていない。生存延長の幅、モデル数、サブタイプ別の効果、検体の年齢層は抄録からは分からず、シンバスタチン併用の効果もex vivoの所見にとどまる。",
+   "c": [
+    [
+     "lacking available targeted therapies",
+     "利用可能な~を欠く",
+     "lack available ~",
+     "Many infants with relapsed leukemia lack available treatment options."
+    ],
+    [
+     "is essential for",
+     "~に不可欠である",
+     "be essential for ~",
+     "Early MRD assessment is essential for risk stratification."
+    ],
+    [
+     "a promising therapeutic target",
+     "有望な治療標的",
+     "a promising therapeutic target",
+     "This surface antigen may be a promising therapeutic target in pediatric AML."
+    ],
+    [
+     "To investigate the role of",
+     "~の役割を調べるために",
+     "to investigate the role of ~",
+     "To investigate the role of MRD before transplant, we reviewed 80 children with ALL."
+    ],
+    [
+     "displays greater activity against",
+     "~に対してより強い活性を示す",
+     "display greater activity against ~",
+     "The new inhibitor displays greater activity against resistant blasts than the older drug."
+    ],
+    [
+     "provide pre-clinical rationale for",
+     "~の前臨床的な根拠を示す",
+     "provide pre-clinical rationale for ~",
+     "These data provide pre-clinical rationale for a phase 1 trial in children with relapsed sarcoma."
+    ]
+   ]
+  },
+  {
+   "id": "43183201",
+   "j": "N Engl J Med",
+   "d": "2026-12-12",
+   "en": "Long-Term Red-Cell Exchange in High-Risk Adults with Sickle Cell Disease",
+   "au": "Gladwin MT, et al.",
+   "a": "2026-12-23",
+   "tag": "鎌状赤血球症",
+   "ja": "高リスク成人鎌状赤血球症への長期赤血球交換輸血",
+   "one": "月1回の交換輸血で緊急受診または死亡の年間発生率が低下した。",
+   "s": [
+    "肺高血圧症や慢性腎臓病を伴う成人の鎌状赤血球症では、入院、臓器障害、死亡のリスクが高い。",
+    "死亡リスクの高い成人患者を、月1回の赤血球交換輸血と標準治療の併用群、標準治療単独群に無作為に割り付け、13か月間治療した。主要評価項目は、本症に関連する緊急受診または死亡の年間発生率である。",
+    "173例を割り付けた。主要評価項目の年間発生率は交換輸血群2.09、標準治療群3.45だった(率比0.66、95%CI 0.44〜1.00、P=0.049)。4〜12か月の異常Hb割合は22%対68%、DOOR解析で転帰がより悪いことの比例オッズ比は0.49(95%CI 0.28〜0.87)だった。",
+    "高リスクの成人鎌状赤血球症では、長期の交換輸血により、標準治療単独より緊急受診または死亡の発生率が低くなった。"
+   ],
+   "mean": "臓器合併症などで死亡リスクの高い成人患者に、定期的な交換輸血を検討する根拠となる。小児期から診てきた患者の成人移行後の治療を考える際にも参考になる。",
+   "w": "対象は高リスクの成人で、小児や低リスク例にはそのまま当てはめられない。率比の信頼区間の上限は1.00で、死亡単独の結果や鉄過剰、同種免疫などの有害事象は抄録に記載がない。",
+   "c": [
+    [
+     "are at increased risk for",
+     "~のリスクが高い",
+     "be at increased risk for ~",
+     "Infants with this subtype are at increased risk for early relapse."
+    ],
+    [
+     "randomly assigned adults",
+     "~を無作為に割り付ける",
+     "randomly assign ~",
+     "We randomly assigned children to receive either prophylaxis or observation."
+    ],
+    [
+     "plus standard care",
+     "標準治療に加えて~",
+     "~ plus standard care",
+     "The patients received the study drug plus standard care."
+    ],
+    [
+     "underwent randomization",
+     "無作為割り付けを受ける",
+     "undergo randomization",
+     "Eighty children underwent randomization after the end of induction."
+    ],
+    [
+     "in the two groups, respectively",
+     "2群でそれぞれ",
+     "~ in the two groups, respectively",
+     "Event-free survival was 85% and 72% in the two groups, respectively."
+    ],
+    [
+     "resulted in a lower rate of",
+     "~の発生率の低下をもたらす",
+     "result in a lower rate of ~",
+     "The new regimen resulted in a lower rate of severe infection."
+    ]
+   ],
+   "k": 1
+  },
+  {
+   "id": "43183190",
+   "j": "N Engl J Med",
+   "d": "2026-12-13",
+   "en": "Ivosidenib and Intensive Chemotherapy in IDH1-Mutant Acute Myeloid Leukemia",
+   "au": "Wouters BJ, et al.",
+   "a": "2026-12-23",
+   "tag": "AML",
+   "ja": "IDH1変異AML、強化化学療法へのイボシデニブ追加でEFSとOSが改善",
+   "one": "イボシデニブ追加で2年EFSは73.5%対34.7%、3年OSも有意に改善した。",
+   "s": [
+    "IDH1阻害薬イボシデニブと強化化学療法の併用は、初発IDH1変異AMLで実施可能と示されていた。本試験は生存への上乗せ効果を第3相で検証した。",
+    "強化化学療法が可能な初発IDH1変異AMLまたはMDS-EB2の487例を、イボシデニブ群とプラセボ群に1:1で割り付けた二重盲検試験である。試験薬は寛解導入から地固め、単剤維持まで用い、主要評価項目はEFS、重要な副次評価項目はOSとした。",
+    "2年EFSはイボシデニブ群73.5%、プラセボ群34.7%だった(HR 0.32、95% CI 0.23〜0.44、P<0.001)。3年OSは76.8%対56.8%だった(HR 0.49、95% CI 0.35〜0.68、P<0.001)。グレード3以上の有害事象は両群とも血液毒性が最多だった。",
+    "初発IDH1変異AMLまたはMDS-EB2で、強化化学療法へのイボシデニブ追加はEFSとOSを改善した。"
+   ],
+   "mean": "強化化学療法が可能な初発例では、診断時にIDH1変異を調べる意義が高まる。導入から維持まで標的薬を組み込む治療戦略を、無作為化試験が支持した。",
+   "w": "抄録に対象年齢や小児例の記載はなく、小児にそのまま当てはめることはできない。導入・地固め・維持の各段階の寄与は分けて評価できず、移植の有無別の成績や有害事象の頻度も抄録では不明である。",
+   "c": [
+    [
+     "were eligible for intensive chemotherapy",
+     "~の適応がある、~の対象となる",
+     "be eligible for ~",
+     "Children in second remission were eligible for transplantation."
+    ],
+    [
+     "were randomly assigned in a 1:1 ratio",
+     "1:1の比で無作為に割り付けられる",
+     "be randomly assigned in a 1:1 ratio to ~",
+     "Patients were randomly assigned in a 1:1 ratio to receive either antifungal prophylaxis or placebo."
+    ],
+    [
+     "a prespecified number of events",
+     "事前に規定した数の~",
+     "a prespecified number of ~",
+     "The interim analysis was planned after a prespecified number of relapses."
+    ],
+    [
+     "significantly favored",
+     "~のほうが有意に良好である",
+     "significantly favor ~",
+     "Event-free survival significantly favored the immunotherapy arm in children with first relapse."
+    ],
+    [
+     "The median follow-up was",
+     "追跡期間の中央値は~である",
+     "the median follow-up was ~",
+     "The median follow-up was 5 years for survivors in our cohort."
+    ],
+    [
+     "the most frequently reported adverse events",
+     "最も多く報告された~",
+     "the most frequently reported ~",
+     "Febrile neutropenia was the most frequently reported complication during induction."
+    ]
+   ],
+   "k": 1
+  },
+  {
+   "id": "43181264",
+   "j": "Lancet",
+   "d": "2026-12-13",
+   "en": "Weekly dihydroartemisinin-piperaquine versus sulphonamide-based drugs for malaria chemoprevention in children with sickle cell anaemia in eastern Uganda (H-PRIME): a multicentre, open-label, factorial, randomised, phase 3 trial",
+   "au": "Williams TN, et al.",
+   "a": "2026-12-23",
+   "tag": "鎌状赤血球症",
+   "ja": "鎌状赤血球症児のマラリア予防、週1回DPで関連入院が減少",
+   "one": "週1回DPはサルファ剤系予防よりマラリア関連入院が少なく、率比は0.45だった。",
+   "s": [
+    "サハラ以南アフリカの鎌状赤血球症児では、マラリアが重い疾病負担と死亡の原因である。月1回のスルファドキシン・ピリメタミン(SP)が推奨されることが多いが、葉酸拮抗薬耐性の拡大で効果の低下が懸念される。",
+    "ウガンダ東部の多施設共同、非盲検、2×2×2要因、第3相ランダム化比較試験である。1〜10歳の患児を週1回ジヒドロアルテミシニン・ピペラキン(DP)群と月1回SP群に1:1で割り付け、マラリア関連入院を主要評価項目とした。",
+    "1795人が治療を受け、追跡期間中央値は21か月だった。マラリア関連入院はDP群120件、SP群260件で、100人年あたり7対16、率比0.45(95%CI 0.34〜0.60)だった。全入院も減ったが(率比0.69、0.57〜0.83)、死亡に差があるという証拠は得られなかった(ハザード比0.64、0.34〜1.19)。",
+    "週1回DPはサルファ剤系の予防に比べ、マラリア関連入院と全入院を有意に減らし、心臓の安全性シグナルは認めなかった。"
+   ],
+   "mean": "マラリア流行地の鎌状赤血球症児で、予防薬の方針を見直す根拠となる。流行地でない日本の診療にそのまま当てはまる結果ではない。",
+   "w": "非盲検試験で、第4回中間解析で有効性により早期中止されており、効果が過大に見積もられた可能性がある。SP群のうちコトリモキサゾールにも割り付けられた児は同薬のみを服用し、心電図の評価は1施設200人に限られる。",
+   "c": [
+    [
+     "standard of care",
+     "標準治療",
+     "standard of care",
+     "What is the current standard of care for relapsed disease at your center?"
+    ],
+    [
+     "were randomly assigned",
+     "~に無作為に割り付けられる",
+     "be randomly assigned to ~",
+     "Patients were randomly assigned to either a short or a long infusion."
+    ],
+    [
+     "stopped early for efficacy",
+     "有効性により早期中止となる",
+     "be stopped early for efficacy",
+     "The trial was stopped early for efficacy after the second interim analysis."
+    ],
+    [
+     "with no evidence of interaction by",
+     "~による交互作用の証拠はなく",
+     "with no evidence of interaction by ~",
+     "The benefit was consistent, with no evidence of interaction by age group."
+    ],
+    [
+     "there was no evidence of differences in",
+     "~に差があるという証拠はなかった",
+     "there is no evidence of differences in ~",
+     "There was no evidence of differences in overall survival between the two conditioning regimens."
+    ],
+    [
+     "These findings support a review of",
+     "これらの知見は~の見直しを支持する",
+     "these findings support a review of ~",
+     "These findings support a review of our transfusion thresholds in children after transplant."
+    ]
+   ]
+  },
+  {
+   "id": "43179919",
+   "j": "J Clin Oncol",
+   "d": "2026-12-12",
+   "en": "Personalized Genome-Informed Prediction of Acute Myeloid Leukemia Relapse",
+   "au": "Hourigan CS, et al.",
+   "a": "2026-12-23",
+   "tag": "AML",
+   "ja": "全ゲノム情報に基づく個別化血液MRDが成人AMLの移植後再発を予測",
+   "one": "移植前の血液pMRD陰性例は、12か月再発率が1%と低かった。",
+   "s": [
+    "AMLでは形態学的寛解でも再発リスクが残る。しかし、全例に使える高感度のMRD検査はまだない。",
+    "米国18施設の前向き非ランダム化研究である。初回の地固め同種移植を受ける完全寛解の成人AMLで、全ゲノム情報に基づく個別化MRD(pMRD)を血液で中央測定し、非再発死亡を競合リスクとして累積再発率を主要評価項目とした。",
+    "登録した255例の全例で検査に成功し、101例(40%)が移植前pMRD陰性だった。陰性例は陽性例より12か月累積再発率が低く(1%対22%、HR 0.13、95% CI 0.05〜0.37)、18か月全生存率が高かった(94%対75%、HR 0.23、95% CI 0.10〜0.51)。移植後1年以内の再発35例中34例(97%)を移植前検査で予測し、前処置強度やドナー種別などの調整後も再発・生存との関連は独立していた。",
+    "血液を用いた個別化MRD検査は、評価した寛解期AMLの全例に適用でき、再発予測の感度が高かった。"
+   ],
+   "mean": "骨髄ではなく血液で、移植前の再発リスクを層別化できる可能性がある。移植後の連続測定は、移植前検査で予測できなかった晩期再発の早期発見に役立つ可能性がある。",
+   "w": "対象は19〜79歳の成人移植例で、小児や非移植例にそのまま当てはめることはできない。陽性でも12か月再発率は22%であり、pMRDに基づく治療介入が予後を改善するかは、この抄録からは分からない。",
+   "c": [
+    [
+     "remain at risk of relapse",
+     "依然として~のリスクがある",
+     "remain at risk of ~",
+     "Some children remain at risk of late infection even after immune recovery."
+    ],
+    [
+     "is not yet available",
+     "まだ利用できない",
+     "be not yet available",
+     "A pediatric formulation of this drug is not yet available in Japan."
+    ],
+    [
+     "The pre-specified primary endpoint was",
+     "事前に規定した主要評価項目は~であった",
+     "the pre-specified primary endpoint was ~",
+     "The pre-specified primary endpoint was event-free survival at three years."
+    ],
+    [
+     "At a median follow-up of",
+     "追跡期間中央値~の時点で",
+     "at a median follow-up of ~",
+     "At a median follow-up of five years, most patients were alive and disease-free."
+    ],
+    [
+     "remained independently associated with",
+     "~と独立して関連し続ける",
+     "remain independently associated with ~",
+     "Age at diagnosis remained independently associated with survival in our cohort."
+    ],
+    [
+     "after adjustment for",
+     "~で調整した後に",
+     "after adjustment for ~",
+     "The difference was no longer significant after adjustment for disease stage."
+    ]
+   ],
+   "k": 1
+  },
   {
    "id": "42748428",
    "j": "N Engl J Med",
