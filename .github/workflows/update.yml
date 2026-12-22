@@ -24,6 +24,7 @@ jobs:
       contents: write
     outputs:
       ids: ${{ steps.run.outputs.ids }}
+      stopped: ${{ steps.run.outputs.stopped }}
     steps:
       - uses: actions/checkout@v5
         with: { ref: main }
@@ -38,7 +39,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add site/papers.json data/seen.json
-          git commit -m "論文を更新" && git push
+          git diff --cached --quiet || (git commit -m "論文を更新" && git push)
   deploy:
     needs: update
     if: always() && needs.update.result != 'failure' && needs.update.result != 'cancelled' && !(github.event_name == 'workflow_dispatch' && inputs.test)
@@ -60,7 +61,7 @@ jobs:
         uses: actions/deploy-pages@v4
   notify:
     needs: [update, deploy]
-    if: always() && ((github.event_name == 'workflow_dispatch' && inputs.test) || (needs.update.result == 'success' && needs.deploy.result == 'success'))
+    if: always() && ((github.event_name == 'workflow_dispatch' && inputs.test) || needs.update.result == 'failure' || (needs.update.result == 'success' && needs.deploy.result == 'success'))
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
@@ -72,5 +73,7 @@ jobs:
         env:
           NEW_IDS: ${{ needs.update.outputs.ids }}
           TEST: ${{ inputs.test }}
+          STOPPED: ${{ needs.update.outputs.stopped }}
+          UPDATE_RESULT: ${{ needs.update.result }}
           VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
           PUSH_SUBSCRIPTION: ${{ secrets.PUSH_SUBSCRIPTION }}
