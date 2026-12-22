@@ -1,0 +1,594 @@
+{
+ "updated": "2026-12-22T20:59:14.280Z",
+ "papers": [
+  {
+   "id": "42748428",
+   "j": "N Engl J Med",
+   "d": "2026-09-17",
+   "tag": "ALL",
+   "ja": "高リスク小児B-ALLで、化学療法2サイクルをブリナツモマブに置き換え",
+   "en": "Blinatumomab for Replacing Chemotherapy in Pediatric Acute Lymphoblastic Leukemia",
+   "au": "Schrappe M, et al.",
+   "one": "毒性の強い化学療法を置き換え、再発などのイベントと感染の両方が減った。",
+   "s": [
+    "新規診断の高リスクB-ALLで、強い化学療法の一部を安全に置き換えられるかを検証した。",
+    "地固め後の709例を、ブリナツモマブ2サイクルと化学療法2サイクルに1対1で割り付けた。主要評価項目はEFS。",
+    "4年EFSは83.0%対70.3%（HR 0.51）。治療関連の感染は23.9%対69.4%。神経毒性は12.0%対3.2%で、ブリナツモマブ群に多かった。",
+    "2サイクルの置き換えにより、4年EFSが有意に改善した。"
+   ],
+   "mean": "AALL1731は「上乗せ」、本試験は「置き換え」。化学療法を減らしながら成績を上げられることを高リスク群で示した点が重要。",
+   "w": "観察期間中央値2.9年の中間解析。CNS再発と晩期合併症は抄録に記載がない。",
+   "a": "2026-12-23",
+   "c": [
+    [
+     "resulted in a significantly greater",
+     "有意に大きい〜をもたらした",
+     "resulted in a significantly greater ~",
+     "The new regimen resulted in a significantly greater response rate."
+    ],
+    [
+     "was defined as the time from",
+     "〜からの期間と定義した",
+     "was defined as the time from ~ to ~",
+     "Overall survival was defined as the time from transplant to death."
+    ],
+    [
+     "at a median follow-up of",
+     "追跡期間中央値〜の時点で",
+     "at a median follow-up of ~",
+     "At a median follow-up of three years, most patients were alive."
+    ],
+    [
+     "may offer an option to",
+     "〜する選択肢になり得る",
+     "may offer an option to ~",
+     "This drug may offer an option to avoid transplantation."
+    ]
+   ]
+  },
+  {
+   "id": "42274009",
+   "j": "N Engl J Med",
+   "d": "2026-09-10",
+   "tag": "遺伝子治療",
+   "ja": "5〜11歳のβサラセミア・鎌状赤血球症に対するexa-cel",
+   "en": "Exa-cel in Children with Transfusion-Dependent β-Thalassemia or Sickle Cell Disease",
+   "au": "Frangoul H, et al.",
+   "one": "評価できた16例全員で効果が得られたが、前処置に関連した死亡が1例あった。",
+   "s": [
+    "12歳以上で有効だった遺伝子編集細胞治療を、5〜11歳で評価した。",
+    "単群の第3相試験2件。ブスルファンによる骨髄破壊的前処置の後に投与した。",
+    "サラセミア15例、鎌状赤血球症11例に投与。16か月以上追跡した各8例は、全例が輸血不要または重症発作なし。重症の肝VODが2例あり、うち1例が死亡した。",
+    "16か月以上追跡できた例では効果が得られたが、全例にGrade 3以上の有害事象があった。"
+   ],
+   "mean": "同種移植のドナーがいない小児の選択肢になり得る。前処置の毒性は残るため、移植との比較が論点になる。",
+   "w": "少数例の単群試験で、10例はまだ評価時期に達していない。",
+   "a": "2026-12-23",
+   "c": [
+    [
+     "assessed as being related to",
+     "〜に関連すると判定される",
+     "be assessed as being related to ~",
+     "The liver toxicity was assessed as being related to busulfan."
+    ],
+    [
+     "was not yet evaluable",
+     "まだ評価できない",
+     "not yet evaluable",
+     "The response was not yet evaluable in three patients."
+    ],
+    [
+     "followed for at least",
+     "少なくとも〜の間追跡される",
+     "be followed for at least ~",
+     "All patients were followed for at least two years."
+    ],
+    [
+     "the need for",
+     "〜の必要性",
+     "the need for ~",
+     "Early treatment may reduce the need for transfusions."
+    ]
+   ]
+  },
+  {
+   "id": "42486975",
+   "j": "Nature",
+   "d": "2026-09",
+   "tag": "ゲノム",
+   "ja": "小児がん再発時の変異は、前治療によって形づくられる",
+   "en": "Prior therapy defines mutation profiles in childhood cancer at relapse",
+   "au": "Layeghifard M, et al.",
+   "one": "治療後の腫瘍では体細胞変異が2倍に増え、白金製剤の影響が最も大きかった。",
+   "s": [
+    "抗がん剤がDNAに与える傷の量は、よく分かっていなかった。",
+    "治療量の記録がそろった多施設の腫瘍を全ゲノム解析し、変異の型から原因を推定した。",
+    "治療後の腫瘍は未治療に比べ、変異の総量が2倍。白金製剤を使った腫瘍の3分の1超で、1年以内にその痕跡が検出された。",
+    "化学療法そのものが、再発腫瘍の進化を促す要因になり得る。"
+   ],
+   "mean": "治療減量を支持する根拠の一つ。耐性クローンを増える前に追跡する検査への応用も期待される。",
+   "w": "変異の増加が、そのまま再発や予後の悪化を意味するわけではない。",
+   "a": "2026-12-23",
+   "c": [
+    [
+     "These data highlight opportunities for",
+     "これらのデータは〜の可能性を示している",
+     "These data highlight opportunities for ~",
+     "These data highlight opportunities for earlier intervention."
+    ],
+    [
+     "nearly three times the number of",
+     "〜の3倍近い数の",
+     "nearly three times the number of ~",
+     "We treated nearly three times the number of patients this year."
+    ],
+    [
+     "provides genomic evidence for",
+     "〜のゲノム上の根拠を示す",
+     "provide genomic evidence for ~",
+     "Our study provides genomic evidence for clonal evolution."
+    ],
+    [
+     "more than one-third of",
+     "〜の3分の1を超える",
+     "more than one-third of ~",
+     "More than one-third of survivors had endocrine problems."
+    ],
+    [
+     "is unclear",
+     "〜は明らかでない",
+     "~ is unclear",
+     "The best timing of transplantation is unclear."
+    ]
+   ]
+  },
+  {
+   "id": "42721980",
+   "j": "Lancet",
+   "d": "2026-09-12",
+   "tag": "サラセミア",
+   "k": 1,
+   "ja": "輸血依存性サラセミアの成人に対する経口薬ミタピバット",
+   "en": "Efficacy and safety of mitapivat in adults with transfusion-dependent α-thalassaemia or β-thalassaemia (ENERGIZE-T)",
+   "au": "Cappellini MD, et al.",
+   "one": "α型・β型の両方を対象に、飲み薬で輸血量を減らせることを示した。",
+   "s": [
+    "α型には疾患を修飾する薬がなく、β型にも経口薬がなかった。",
+    "19か国の成人258例を、ミタピバットと偽薬に2対1で割り付けた48週間の二重盲検試験。",
+    "輸血量が基準以上に減った患者は30%対13%。有害事象による中止は6%対1%。死亡はなかった。",
+    "輸血の負担を有意に減らし、忍容性はおおむね良好だった。"
+   ],
+   "mean": "成人の試験だが、小児期から診る患者の将来の選択肢として知っておきたい。",
+   "w": "小児は対象外。約7割の患者は、主要評価項目の基準に達していない。",
+   "a": "2026-12-23",
+   "c": [
+    [
+     "a favourable benefit-risk profile",
+     "利益がリスクを上回る良好なバランス（favourableは英国式、米国式はfavorable）",
+     "a favourable benefit-risk profile",
+     "The drug showed a favourable benefit-risk profile in children."
+    ],
+    [
+     "was generally well tolerated",
+     "おおむね忍容性が良好である",
+     "be generally well tolerated",
+     "The conditioning regimen was generally well tolerated."
+    ],
+    [
+     "a substantial unmet need",
+     "満たされていない大きな医療ニーズ",
+     "a substantial unmet need",
+     "There is a substantial unmet need in refractory AML."
+    ],
+    [
+     "These findings support",
+     "これらの結果は〜を支持する",
+     "These findings support ~",
+     "These findings support the use of haploidentical donors."
+    ]
+   ]
+  },
+  {
+   "id": "42497367",
+   "j": "J Clin Oncol",
+   "d": "2026-09-20",
+   "tag": "AML",
+   "ja": "小児AMLの寛解導入：CPX-351は標準療法に劣る（AAML1831）",
+   "en": "AAML1831: A Phase III Trial Comparing Standard Induction Therapy With CPX-351 in De Novo Pediatric AML",
+   "au": "Pollard JA, et al.",
+   "one": "期待されたリポソーム製剤だったが、低リスク群で再発が増えた。",
+   "s": [
+    "CPX-351が、標準のDA療法（ダウノルビシン＋シタラビン）を上回るかを検証した。",
+    "FLT3野生型の721例を割り付け。両群ともゲムツズマブ オゾガマイシンを併用した。",
+    "2年EFSはDA 62.2%、CPX-351 51.2%。低リスク群の2年再発率は23.6%対39.9%。高リスク群のDFSは同程度だった。",
+    "中間解析でCPX-351の成績が劣り、割り付けを中止した。"
+   ],
+   "mean": "小児の初発AMLでは、標準のDA＋GOを支持する結果。成人の知見を小児にそのまま当てはめられない例でもある。",
+   "w": "主解析はFLT3野生型が対象で、他の集団には直接当てはめられない。",
+   "a": "2026-12-23",
+   "c": [
+    [
+     "We hypothesized that",
+     "私たちは〜という仮説を立てた",
+     "We hypothesized that ~",
+     "We hypothesized that early transplant would improve survival."
+    ],
+    [
+     "was comparable for",
+     "〜で同程度である",
+     "be comparable for ~",
+     "Survival was comparable for both groups."
+    ],
+    [
+     "largely driven by",
+     "主に〜による",
+     "be largely driven by ~",
+     "The difference was largely driven by early relapses."
+    ],
+    [
+     "was inferior to",
+     "〜に劣る",
+     "be inferior to ~",
+     "The new drug was inferior to standard therapy."
+    ]
+   ]
+  },
+  {
+   "id": "42296977",
+   "j": "Lancet Haematol",
+   "d": "2026-07",
+   "tag": "ALL",
+   "ja": "超高リスク初回再発B-ALLに対するイノツズマブ単剤（ITCC-059）",
+   "en": "Inotuzumab ozogamicin in paediatric very high risk first B-cell acute lymphoblastic leukaemia relapse (ITCC-059)",
+   "au": "Peccatori N, et al.",
+   "one": "化学療法が効きにくい早期再発などで、単剤の奏効率が71%だった。",
+   "s": [
+    "早期再発や予後不良の遺伝子異常を持つ初回再発は、化学療法の成績が悪い。",
+    "CD22陽性の1歳超18歳未満を対象とした単群第2相試験。37例に投与した。",
+    "主要解析31例の奏効率は71%。移植した23例中4例にSOSが起きたが、全例回復した。治療関連死亡はなかった。",
+    "再寛解導入療法として高い活性を示した。"
+   ],
+   "mean": "移植へつなぐ選択肢になる。TCF3::HLF、低二倍体、TP53異常など、治りにくい群を対象にした点が貴重。",
+   "w": "対照群がない少数例の試験。移植予定例ではSOS対策が必要。",
+   "a": "2026-12-23",
+   "c": [
+    [
+     "a favourable toxicity profile",
+     "毒性が少なく良好な安全性（favourableは英国式）",
+     "a favourable toxicity profile",
+     "This combination had a favourable toxicity profile."
+    ],
+    [
+     "have very poor outcomes with",
+     "〜では予後が非常に悪い",
+     "have very poor outcomes with ~",
+     "These patients have very poor outcomes with chemotherapy alone."
+    ],
+    [
+     "Due to slow recruitment",
+     "症例登録が進まなかったため",
+     "Due to slow recruitment, ~",
+     "Due to slow recruitment, the trial was closed early."
+    ],
+    [
+     "We aimed to evaluate",
+     "〜を評価することを目的とした",
+     "We aimed to evaluate ~",
+     "We aimed to evaluate the safety of this regimen."
+    ],
+    [
+     "follow-up is ongoing",
+     "追跡は継続中である",
+     "follow-up is ongoing",
+     "Enrollment is complete, but follow-up is ongoing."
+    ],
+    [
+     "showed high activity",
+     "高い効果を示す",
+     "show high activity",
+     "The antibody showed high activity in relapsed ALL."
+    ]
+   ]
+  },
+  {
+   "id": "42743455",
+   "j": "J Clin Oncol",
+   "d": "2026-12-10",
+   "tag": "固形腫瘍",
+   "ja": "Ewing肉腫：血中循環腫瘍DNAによるリスク分類",
+   "en": "Circulating Tumor DNA Profiling Defines Risk Classification in Patients With Ewing Sarcoma",
+   "au": "Shulman DS, et al.",
+   "one": "治療前の血液検査で、限局例・転移例の両方を予後別に分けられた。",
+   "s": [
+    "Ewing肉腫では、治療を調整するための明確なリスク群が求められている。",
+    "限局例140例と転移例255例で、治療前のctDNAを前向きに測定した。",
+    "ctDNA高値は限局例（HR 2.36）でも転移例（HR 2.15）でも予後不良と関連した。TP53異常やctDNAの残存がある転移例は特に不良だった。",
+    "ctDNA量と臨床・遺伝子情報の組み合わせで、低・中間・高リスクに分けられた。"
+   ],
+   "mean": "将来、治療の強化や減量を決める目印になる可能性がある。",
+   "w": "予後が分かることと、治療を変えて成績が上がることは別。介入試験が必要。",
+   "a": "2026-12-23",
+   "c": [
+    [
+     "was associated with inferior outcomes",
+     "予後不良と関連している",
+     "be associated with inferior outcomes",
+     "MRD before transplant was associated with inferior outcomes."
+    ],
+    [
+     "remains a high priority for",
+     "〜にとって依然として優先度が高い",
+     "remain a high priority for ~",
+     "Reducing late effects remains a high priority for survivors."
+    ],
+    [
+     "a subset of patients",
+     "一部の患者",
+     "a subset of patients",
+     "A subset of patients relapsed after transplant."
+    ],
+    [
+     "had dismal outcomes",
+     "予後が極めて不良である",
+     "have dismal outcomes",
+     "Patients with early relapse had dismal outcomes."
+    ],
+    [
+     "We sought to",
+     "私たちは〜しようとした（目的を述べる）",
+     "We sought to ~",
+     "We sought to identify risk factors for relapse."
+    ]
+   ]
+  },
+  {
+   "id": "41738671",
+   "j": "Pediatr Blood Cancer",
+   "d": "2026-04",
+   "tag": "ALL",
+   "ja": "Ph陽性小児ALL：MRDに基づき移植を減らすJCCG ALL-Ph13",
+   "en": "Combined Tyrosine Kinase Inhibitors and Chemotherapy Based on MRD in Children With Ph+ ALL: JCCG ALL-Ph13",
+   "au": "Sato A, et al.",
+   "one": "第1寛解期での移植を15%に抑え、5年OSは85%だった。",
+   "s": [
+    "前試験では全例に第1寛解期での移植を予定していた。移植を減らせるかを検証した。",
+    "適格41例。イマチニブで開始し、MRD陽性ならダサチニブへ変更する単群第2相試験。",
+    "第1寛解期の移植は6例。3年EFSは65%、5年EFSは48%に低下したが、5年OSは85%を維持した。敗血症による死亡が4例あり、計画を改訂した。",
+    "前試験と同等の成績を保ちながら、移植を大きく減らした。"
+   ],
+   "mean": "国内のデータとして重要。3年以降の再発があり、TKIをいつまで続けるかが課題。",
+   "w": "単群で少数例。過去の試験との比較である。",
+   "a": "2026-12-23",
+   "c": [
+    [
+     "while maintaining comparable outcomes",
+     "同等の成績を保ちながら",
+     "while maintaining comparable outcomes",
+     "We reduced chemotherapy while maintaining comparable outcomes."
+    ],
+    [
+     "have a poor prognosis",
+     "予後不良である",
+     "have a poor prognosis",
+     "Infants with this fusion gene have a poor prognosis."
+    ],
+    [
+     "was indicated for",
+     "〜に適応がある",
+     "be indicated for ~",
+     "Transplantation was indicated for high-risk patients."
+    ],
+    [
+     "is needed to",
+     "〜するために必要である",
+     "~ is needed to ~",
+     "Longer follow-up is needed to assess late effects."
+    ]
+   ]
+  },
+  {
+   "id": "41259231",
+   "j": "Blood",
+   "d": "2026-03-19",
+   "tag": "移植",
+   "ja": "低二倍体・BCR::ABL1陽性ALLの同種移植成績（FORUM試験）",
+   "en": "Outcomes of BCP-ALL with hypodiploidy or BCR::ABL1 fusion in children undergoing allogeneic HSCT: FORUM study",
+   "au": "Buechner J, et al.",
+   "one": "遺伝子群の間で全体の成績差はなかったが、低二倍体の第2寛解期移植は不良だった。",
+   "s": [
+    "予後不良とされる遺伝子異常が、移植後の成績に影響するかを調べた。",
+    "FORUM試験でHLA適合ドナーから移植した4歳以上のBCP-ALL 741例を解析した。",
+    "3年OSとEFSに群間の有意差はなし。移植時MRD陽性は全群で予後不良因子。BCR::ABL1陽性の第2寛解期移植の3年OSは96%。",
+    "統一した移植法により同等の成績が得られ、BCR::ABL1陽性例では移植後のTKIが成績を改善した。"
+   ],
+   "mean": "低二倍体は再発後の救援が難しく、CAR-Tでも困難だった。移植時期とMRDの制御が重要になる。",
+   "w": "TKI投与の効果はランダム化比較ではない。",
+   "a": "2026-12-23",
+   "c": [
+    [
+     "did not differ significantly between",
+     "〜の間で有意差がなかった",
+     "did not differ significantly between ~",
+     "Survival did not differ significantly between the two groups."
+    ],
+    [
+     "yielded comparable outcomes",
+     "同等の成績をもたらす",
+     "yield comparable outcomes",
+     "Both donor types yielded comparable outcomes."
+    ],
+    [
+     "were difficult to salvage",
+     "救援治療が難しい",
+     "be difficult to salvage",
+     "Patients who relapsed early were difficult to salvage."
+    ],
+    [
+     "confers a high risk of",
+     "〜の高いリスクをもたらす",
+     "confer a high risk of ~",
+     "This mutation confers a high risk of relapse."
+    ],
+    [
+     "By contrast",
+     "それに対して",
+     "By contrast, ~",
+     "By contrast, the control group had more relapses."
+    ],
+    [
+     "driven by",
+     "〜によって生じる",
+     "driven by ~",
+     "The poor survival was driven by infections."
+    ]
+   ]
+  },
+  {
+   "id": "42067644",
+   "j": "Nat Genet",
+   "d": "2026-05",
+   "tag": "骨髄不全",
+   "ja": "再生不良性貧血のクローン性造血を1細胞レベルで解析",
+   "en": "High-resolution single-cell mapping of clonal hematopoiesis and structural variation in aplastic anemia",
+   "au": "Yoshida M, et al.",
+   "one": "免疫の攻撃を逃れるHLA欠失クローンが、診断の何年も前から生じていた。",
+   "s": [
+    "再生不良性貧血では、T細胞の攻撃を逃れた造血細胞がクローンとして増える。",
+    "619例のゲノム解析と、約30万個の1細胞解析を行った。",
+    "69%にクローン性造血を認めた。1人あたり中央値3個のHLA欠失があり、CHIP変異とはほとんど共存しなかった。",
+    "造血細胞は、複数の経路で並行して免疫から逃れている。"
+   ],
+   "mean": "小児例ではASXL1、BCOR、BCORL1の変異が多かった。クローンを見つけたときの意味づけに役立つ。",
+   "w": "病態を調べた研究で、治療方針を直接決めるものではない。",
+   "a": "2026-12-23",
+   "c": [
+    [
+     "conferred a protective effect against",
+     "〜に対する保護効果をもたらす",
+     "confer a protective effect against ~",
+     "Chronic GVHD conferred a protective effect against relapse."
+    ],
+    [
+     "These findings reveal",
+     "これらの結果は〜を明らかにしている",
+     "These findings reveal ~",
+     "These findings reveal a new mechanism of relapse."
+    ],
+    [
+     "results from",
+     "〜によって起こる",
+     "result from ~",
+     "Graft failure often results from immune rejection."
+    ],
+    [
+     "evidenced by",
+     "〜によって裏付けられる",
+     "as evidenced by ~",
+     "The treatment worked, as evidenced by negative MRD."
+    ]
+   ]
+  },
+  {
+   "id": "43096134",
+   "j": "Pediatr Blood Cancer",
+   "d": "2026-11-26",
+   "tag": "晩期合併症",
+   "ja": "日本の小児がん経験者15,379例の晩期合併症（JCCG）",
+   "en": "Late Effects Among Childhood Cancer Survivors in Japan: A Nationwide Multicenter Study",
+   "au": "Kataoka S, et al.",
+   "one": "半数を超える経験者に、1つ以上の晩期合併症があった。",
+   "s": [
+    "アジアでは、晩期合併症の全国規模のデータが限られていた。",
+    "121施設で、診断から5年以上生存し、直近3年に受診した人を横断的に調べた。",
+    "56.5%に1つ以上、15.4%に3つ以上の合併症。移植は内分泌・代謝の合併症と関連した（調整OR 3.93）。",
+    "疾患と治療によって負担が異なり、リスクに応じた長期フォローが必要。"
+   ],
+   "mean": "国内の患者説明や、長期フォロー体制を考える際の基礎データになる。",
+   "w": "最近受診した人だけが対象のため、頻度が高めに出ている可能性がある。",
+   "a": "2026-12-23",
+   "c": [
+    [
+     "has improved substantially",
+     "大きく改善している",
+     "have improved substantially",
+     "Survival after transplant has improved substantially."
+    ],
+    [
+     "providing a foundation for",
+     "〜の基盤となる",
+     "..., providing a foundation for ~",
+     "We built a national registry, providing a foundation for future studies."
+    ],
+    [
+     "differed substantially by",
+     "〜によって大きく異なる",
+     "differ substantially by ~",
+     "Late effects differed substantially by age at transplant."
+    ],
+    [
+     "remains a major concern",
+     "依然として大きな懸念である",
+     "remain a major concern",
+     "Infertility remains a major concern after transplant."
+    ],
+    [
+     "remain limited",
+     "依然として限られている",
+     "remain limited",
+     "Data on long-term outcomes remain limited."
+    ]
+   ]
+  },
+  {
+   "id": "41905383",
+   "j": "Lancet",
+   "d": "2026-04-04",
+   "tag": "疫学",
+   "ja": "世界68か国・地域の小児がん5年生存（CONCORD-4）",
+   "en": "Progress towards the WHO target of 60% 5-year survival for all childhood cancers combined (CONCORD-4)",
+   "au": "Allemani C, et al.",
+   "one": "多くの高所得国は80%超、参加した低中所得国は50〜60%だった。",
+   "s": [
+    "WHOは、2030年までに世界の小児がん5年生存率を60%にする目標を掲げている。",
+    "307のがん登録から、0〜14歳の約61万人を解析し、国際比較用の指標を作成した。",
+    "多くの国で1990年から改善した。2015〜19年の指標は国の所得水準によって差があった。",
+    "多くの参加国が60%に近いか既に達しており、目標が低すぎる可能性がある。"
+   ],
+   "mean": "国ごとの差を把握し、医療資源をどこに向けるかを考える材料になる。",
+   "w": "がん登録のない国は含まれず、世界全体の実態より良く見えている可能性がある。",
+   "a": "2026-12-23",
+   "c": [
+    [
+     "in as many countries as possible",
+     "できるだけ多くの国で",
+     "in as many ~ as possible",
+     "We want to run the trial in as many hospitals as possible."
+    ],
+    [
+     "close to or had already passed",
+     "〜に近いか、すでに超えている",
+     "be close to or have already passed ~",
+     "Most hospitals were close to or had already passed the target."
+    ],
+    [
+     "may not be ambitious enough",
+     "目標として低すぎるかもしれない",
+     "may not be ambitious enough",
+     "A survival target of 60% may not be ambitious enough."
+    ],
+    [
+     "to assess progress towards",
+     "〜に向けた進捗を評価する",
+     "to assess progress towards ~",
+     "We meet every year to assess progress towards our goals."
+    ],
+    [
+     "should be a useful tool to",
+     "〜するのに役立つ手段になるはずだ",
+     "should be a useful tool to ~",
+     "This score should be a useful tool to predict relapse."
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="新着論文">
+<title>新着論文</title>
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'self' https://eutils.ncbi.nlm.nih.gov">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
+<style>
+:root{--bg:#f3f5f6;--card:#fff;--ink:#18242b;--sub:#5b6b74;--line:#dce2e5;--ac:#0b6a78;--acs:#e0f0f2;--red:#d4372c;--warn:#8a5200;--warns:#fff3dd}
+@media(prefers-color-scheme:dark){:root{--bg:#10171b;--card:#1a2429;--ink:#e8eef0;--sub:#9fb0b8;--line:#2d3b42;--ac:#6cc7d4;--acs:#17363c;--red:#ff6b60;--warn:#f0bd6b;--warns:#362a14}}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,"Hiragino Sans",sans-serif;-webkit-text-size-adjust:100%}
+main,header>div{max-width:680px;margin:auto}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);padding:calc(env(safe-area-inset-top) + 12px) 16px 10px;z-index:2}
+#cfg{margin-left:auto;font-size:15px;font-weight:400}
+h1{font-size:22px;margin:0;display:flex;align-items:center;gap:8px}
+.n{background:var(--red);color:#fff;font-size:14px;line-height:24px;min-width:24px;padding:0 7px;border-radius:12px;text-align:center}
+@media(prefers-color-scheme:dark){.n{color:#2a0805}}
+button,.btn{font:inherit;color:var(--ac);background:none;border:0;padding:0;min-height:44px;cursor:pointer;text-decoration:none}
+button:focus-visible,a:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.f::-webkit-scrollbar{display:none}
+.f{scrollbar-width:none;display:flex;gap:8px;overflow-x:auto;margin-top:6px}
+.f button{white-space:nowrap;padding:0 14px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:14px}
+.f button[aria-pressed=true]{background:var(--ac);color:var(--bg);border-color:var(--ac)}
+main{padding:12px 16px calc(env(safe-area-inset-bottom) + 40px)}
+.c{display:block;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
+.m{font-size:13px;color:var(--sub);display:flex;flex-wrap:wrap;gap:2px 10px;align-items:center}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--red)}
+.k{color:var(--warn);background:var(--warns);padding:0 8px;border-radius:6px}
+.t{font-weight:700;font-size:17px;line-height:1.5;margin:4px 0}
+.read .t{font-weight:500}.o{font-size:14px;color:var(--sub);line-height:1.6}
+.go{width:100%;background:var(--ac);color:var(--bg);border-radius:12px;font-weight:700}
+.bar{display:flex;justify-content:space-between}
+h2{font-size:21px;line-height:1.45;margin:6px 0}
+.en{font-size:14px;color:var(--sub);line-height:1.5}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:14px}
+h3{font-size:17px;margin:0 0 6px}h4{font-size:14px;color:var(--ac);margin:12px 0 0}p{margin:2px 0 8px}
+.w{background:var(--warns);color:var(--warn);border-radius:10px;padding:8px 12px;font-size:14px}
+.a{font-size:15px;line-height:1.65}.s{font-size:13px;color:var(--sub)}
+.ch{border-top:1px solid var(--line);padding:8px 0;font-size:15px;line-height:1.55}
+.l{display:flex;flex-wrap:wrap;gap:0 20px}.l a{display:inline-flex;align-items:center;min-height:44px;color:var(--ac)}
+</style></head><body>
+<header><div id="hd"></div></header><main id="mn"></main>
+<script>
+let P=[];
+const KEY="aijc-v1";let S={r:{},s:{}},F="all",Y=0;
+try{S=Object.assign(S,JSON.parse(localStorage.getItem(KEY)||"{}"))}catch(e){}
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+const $=i=>document.getElementById(i),un=()=>P.filter(p=>!S.r[p.id]).length;
+function idb(){return new Promise((ok,ng)=>{const r=indexedDB.open("aijc",1);r.onupgradeneeded=()=>r.result.createObjectStore("kv");r.onsuccess=()=>ok(r.result);r.onerror=()=>ng(r.error)})}
+let W=Promise.resolve();
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
+ const u=P.filter(p=>!S.r[p.id]).map(p=>p.id);
+ W=W.then(async()=>{const d=await idb();await new Promise((ok,ng)=>{const t=d.transaction("kv","readwrite");t.objectStore("kv").put(u,"unread");t.oncomplete=ok;t.onerror=()=>ng(t.error)});d.close()}).catch(()=>{});
+ try{if(navigator.setAppBadge)(u.length?navigator.setAppBadge(u.length):navigator.clearAppBadge()).catch(()=>{})}catch(e){}}
+const T={all:"すべて",un:"未読",star:"抄読会候補",know:"専門外の重要論文"};
+function list(){const n=un();
+ const up=U?`更新：${new Date(U).toLocaleString("ja-JP",{month:"numeric",day:"numeric",hour:"numeric",minute:"2-digit"})}　`:"";
+ $("hd").innerHTML=`<h1>新着論文 ${n?`<span class="n" aria-label="未読${n}本">${n}</span>`:""}<button id="cfg">通知設定</button></h1><div class="f">${Object.keys(T).map(k=>`<button data-f="${k}" aria-pressed="${k==F}">${T[k]}</button>`).join("")}</div>`;
+ const L=P.filter(p=>F=="all"||F=="un"&&!S.r[p.id]||F=="star"&&S.s[p.id]||F=="know"&&p.k).sort((a,b)=>(b.a||"").localeCompare(a.a||"")||b.d.localeCompare(a.d));
+ $("mn").innerHTML=(F=="star"&&L.length?`<button class="go" id="cp">候補${L.length}本を抄読会用にコピー</button><p class="o" id="cm" role="status">コピーした内容をClaudeに貼り付けると、その論文で抄読会を始められます。</p>`:"")+L.map(p=>`<button class="c ${S.r[p.id]?"read":""}" data-id="${esc(p.id)}"><div class="m">${S.r[p.id]?"":'<span class="dot" role="img" aria-label="未読"></span>'}<b>${esc(p.j)}</b><span>${esc(p.d.replace(/-/g,"/"))}</span><span>${esc(p.tag)}</span>${p.k?'<span class="k">専門外の重要論文</span>':""}${S.s[p.id]?"<span>★ 候補</span>":""}</div><div class="t">${esc(p.ja)}</div><div class="o">${esc(p.one)}</div></button>`).join("")||`<p class="o">${F=="star"?"候補はまだありません。論文を開き、「☆ 抄読会候補にする」を押してください。":"該当する論文はありません。"}</p>`;
+ if($("cp"))$("cp").onclick=()=>copy(L);
+ $("mn").insertAdjacentHTML("beforeend",`<p class="s">${up}解説はAIが抄録だけから作成しています。診療に使う前に原著をご確認ください。</p>`);
+ scrollTo(0,Y)}
+function pick(L){return "AIJC抄読会の候補です。この中の論文で抄読会をしたいです。\n\n"+L.map((p,i)=>`${i+1}. ${p.ja}\n${p.au} ${p.j} ${p.d.slice(0,4)}. PMID ${p.id}\nhttps://pubmed.ncbi.nlm.nih.gov/${p.id}/`).join("\n\n")}
+async function clip(t){try{await navigator.clipboard.writeText(t);return true}catch(e){const a=document.createElement("textarea");a.value=t;document.body.append(a);a.select();let ok=false;try{ok=document.execCommand("copy")}catch(e){}a.remove();return ok}}
+async function copy(L){const ok=await clip(pick(L));
+ $("cm").textContent=ok?"コピーしました。Claudeの入力欄に貼り付けて送ってください。":"コピーできませんでした。もう一度押してください。"}
+function show(id){const p=P.find(x=>x.id==id);if(!p)return list();S.r[id]=1;save();chunks(p);
+ const u=`https://pubmed.ncbi.nlm.nih.gov/${id}/`;
+ $("hd").innerHTML=`<div class="bar"><button id="bk">‹ 一覧</button><button id="st" aria-pressed="${!!S.s[id]}">${S.s[id]?"★ 候補に登録済み":"☆ 抄読会候補にする"}</button></div>`;
+ $("mn").innerHTML=`<div class="m"><b>${esc(p.j)}</b><span>${esc(p.d.replace(/-/g,"/"))}</span><span>${esc(p.au)}</span></div><h2>${esc(p.ja)}</h2><div class="en" lang="en">${esc(p.en)}</div>
+ <section><h3>抄録の原文</h3><div class="a" lang="en" id="ab"><span lang="ja">PubMedから読み込んでいます…</span></div><div class="l"><a target="_blank" rel="noopener" href="${u}">PubMedで開く</a></div><div id="ck" hidden><h4>太字のチャンク：意味と例文</h4><div id="cl"></div><button id="cb">チャンク集の表の形でコピー</button><div class="s" id="cs" role="status"></div></div></section>
+ <section><h3>簡単な解説</h3><p><b>${esc(p.one)}</b></p><p>${esc(p.mean)}</p><div class="w">注意点：${esc(p.w)}</div>${p.chk?'<p class="s">自動確認で、抄録と照合できない数値がありました。数値は原文でご確認ください。</p>':""}</section>
+ <section><h3>日本語版要約</h3>${["背景","方法","結果","結論"].map((h,i)=>`<h4>${h}</h4><p>${esc(p.s[i])}</p>`).join("")}<div class="l"><a target="_blank" rel="noopener" id="tr" hidden>全文を機械翻訳で読む（Google翻訳）</a></div></section>`;
+ $("bk").onclick=()=>{location.hash=""};
+ $("st").onclick=()=>{S.s[id]?delete S.s[id]:S.s[id]=1;save();const b=$("st");b.textContent=S.s[id]?"★ 候補に登録済み":"☆ 抄読会候補にする";b.setAttribute("aria-pressed",!!S.s[id])};
+ scrollTo(0,0);abs(id)}
+// 原文内で太字にするチャンク（1つの抄録につき各1回）
+const CM=new Map();let CR=null;
+function chunks(p){CM.clear();const l=(p.c||[]).slice().sort((a,b)=>b[0].length-a[0].length);for(const c of l)CM.set(c[0].toLowerCase().replace(/\s+/g," "),c);
+ CR=l.length?new RegExp("\\b("+l.map(c=>c[0].replace(/[.*+?^${}()|[\]\\]/g,"\\$&").replace(/\s+/g,"\\s+")).join("|")+")(?![A-Za-z])","gi"):null}
+function bold(q,t,seen){if(!CR){q.append(t);return}let i=0;for(const m of t.matchAll(CR)){const k=m[0].toLowerCase().replace(/\s+/g," ");if(seen.has(k))continue;seen.add(k);q.append(t.slice(i,m.index));const b=document.createElement("b");b.textContent=m[0];q.append(b);i=m.index+m[0].length}q.append(t.slice(i))}
+const C={};
+async function abs(id){const el=$("ab"),cur=()=>location.hash.slice(1)==id&&el.isConnected;try{
+ if(!C[id]){const r=await fetch(`https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=${id}`);if(!r.ok)throw 0;
+  const x=new DOMParser().parseFromString(await r.text(),"text/xml");C[id]=[...x.querySelectorAll("Abstract > AbstractText")].map(n=>[n.getAttribute("Label"),n.textContent]);C[id].c=x.querySelector("CopyrightInformation")?.textContent;if(!C[id].length){delete C[id];throw 0}}
+ if(!cur())return;const g=$("tr");g.href="https://translate.google.com/?sl=en&tl=ja&op=translate&text="+encodeURIComponent(C[id].map(([h,t])=>(h?h+": ":"")+t).join("\n").slice(0,4900));g.hidden=false;
+ el.textContent="";const seen=new Set();for(const[h,t]of C[id]){if(h){const e=document.createElement("h4");e.textContent=h;el.append(e)}const q=document.createElement("p");bold(q,t,seen);el.append(q)}
+ const L=[...seen].map(k=>CM.get(k)).filter(Boolean);$("ck").hidden=!L.length;
+ $("cl").innerHTML=L.map(c=>`<div class="ch"><b lang="en">${esc(c[2])}</b><div>${esc(c[1])}</div><div class="s" lang="en">${esc(c[3])}</div></div>`).join("");
+ $("cb").onclick=async()=>{$("cs").textContent=await clip(L.map(c=>`| ${c[1]} | ${c[2]} | ${c[3]} |`).join("\n"))?"コピーしました。チャンク集の表の最後の行に続けて貼り付けてください。":"コピーできませんでした。もう一度押してください。"};
+ const s=document.createElement("div");s.className="s";s.textContent="出典：PubMed"+(C[id].c?" / "+C[id].c:"");el.append(s)
+ }catch(e){if(cur())el.innerHTML='<span lang="ja">読み込めませんでした。通信状況を確認するか、「PubMedで開く」から開いてください。</span>'}}
+function route(){const id=location.hash.slice(1);id=="setting"?setting():id?show(id):list()}
+const swReady=()=>Promise.race([navigator.serviceWorker.ready,new Promise((_,ng)=>setTimeout(()=>ng(new Error("準備が終わりませんでした。アプリを開き直してください")),10000))]);
+const b64=s=>Uint8Array.from(atob(s.replace(/-/g,"+").replace(/_/g,"/")),c=>c.charCodeAt(0));
+async function setting(){const app=matchMedia("(display-mode: standalone)").matches||navigator.standalone,can="serviceWorker"in navigator&&"PushManager"in window&&"Notification"in window;
+ $("hd").innerHTML=`<div class="bar"><button id="bk">‹ 一覧</button></div>`;$("bk").onclick=()=>{location.hash=""};
+ $("mn").innerHTML=`<h2>通知設定</h2><section>${!app?"<p>先に、Safariの共有ボタンから「ホーム画面に追加」を選び、ホーム画面のアイコンから開いてください。</p>":!can?"<p>この端末では通知を使えません。iOS 16.4以降が必要です。</p>":`<p>1. 通知を許可する</p><button class="go" id="on">通知を許可する</button><p id="ns" class="s" role="status"></p><div id="n2" hidden><p>2. 登録コードをコピーし、GitHubのSecretsに「PUSH_SUBSCRIPTION」という名前で登録する</p><button class="go" id="nc">登録コードをコピー</button><p id="nm" class="s" role="status"></p><p class="s">登録コードはこの端末への通知の宛先です。ほかの人に見せないでください。</p></div>`}</section>
+ <section><h3>未読の整理</h3><button id="ra">すべて既読にする</button></section>`;scrollTo(0,0);
+ $("ra").onclick=()=>{for(const p of P)S.r[p.id]=1;save();$("ra").textContent="すべて既読にしました"};
+ if(!app||!can)return;
+ const ready=s=>{if(!$("n2"))return;$("n2").hidden=false;$("ns").textContent="通知は許可されています。";$("nc").onclick=async()=>{$("nm").textContent=await clip(JSON.stringify(s))?"コピーしました。":"コピーできませんでした。もう一度押してください。"}};
+ $("on").onclick=async()=>{try{if(await Notification.requestPermission()!="granted"){$("ns").textContent="許可されませんでした。iPhoneの「設定」→「通知」から変更できます。";return}
+  const g=await swReady(),k=(await(await fetch("push-key.json")).json()).publicKey;ready(await g.pushManager.getSubscription()||await g.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64(k)}));save()}catch(e){$("ns").textContent="設定できませんでした："+e.message}};
+ try{const g=await swReady(),s=await g.pushManager.getSubscription();if(s)ready(s)}catch(e){}}
+let U="";
+async function load(){const r=await fetch("papers.json",{cache:"no-cache"});if(!r.ok)throw 0;const d=await r.json();P=d.papers;U=d.updated}
+$("mn").addEventListener("click",e=>{const c=e.target.closest("[data-id]");if(c){Y=scrollY;location.hash=c.dataset.id}});
+$("hd").addEventListener("click",e=>{if(e.target.id=="cfg"){location.hash="setting";return}const b=e.target.closest("[data-f]");if(b){F=b.dataset.f;Y=0;list()}});
+addEventListener("hashchange",route);
+load().then(()=>{save();route()}).catch(()=>{$("mn").textContent="論文を読み込めませんでした。通信状況を確認して、開き直してください。"});
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)load().then(()=>{save();if(!location.hash.slice(1)){Y=scrollY;list()}}).catch(()=>{})});
+if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+</script></body></html>
