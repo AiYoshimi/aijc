@@ -53,7 +53,17 @@ export function parseArticles(xml) {
   })).filter((a) => a.id && a.abs);
 }
 
-const client = new Anthropic();
+// 更新が止まった理由を通知の処理へ渡す
+const output = (k, v) => { if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `${k}=${v}\n`); };
+function stop(reason) { console.error(`停止: ${reason}`); output("stopped", reason); }
+export function reasonOf(e) {
+  if (e.status === 402 || /credit balance is too low/i.test(e.message)) return "Claude APIの残高がなくなりました。買い足すと次の朝から再開します。";
+  if (/usage limits|spend limit/i.test(e.message)) return "Claude APIの月の上限に達しました。";
+  if (e instanceof Anthropic.AuthenticationError) return "Claude APIの鍵が無効か、期限切れです。";
+  if (e instanceof Anthropic.RateLimitError) return "Claude APIが混み合っています。次の朝にもう一度試します。";
+  return `Claude APIでエラーが起きました（${e.status ?? "通信"}）。次の朝にもう一度試します。`;
+}
+const client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY || "none" });
 const spent = { input: 0, output: 0 };
 async function ask(system, content, schema, effort) {
   for (let i = 0; i < 2; i++) {
@@ -134,17 +144,22 @@ export async function main() {
   for (let i = 0; i < fresh.length; i += 100) { arts.push(...parseArticles(await pubmed("efetch.fcgi", { id: fresh.slice(i, i + 100).join(","), retmode: "xml" }))); await sleep(500); }
   if (process.env.DRY_RUN) { console.log(arts.map((a) => `${a.id} ${a.d} ${a.j} | ${a.au} | ${a.en}`).join("\n")); return; }
 
-  if (!process.env.ANTHROPIC_API_KEY) { console.error("ANTHROPIC_API_KEY が未登録です。GitHubのSecretsに登録してください。"); process.exit(1); }
+  if (!process.env.ANTHROPIC_API_KEY) return stop("Claude APIの鍵がまだ登録されていません。");
   const added = [];
+  let halted = "";
   if (arts.length) {
     const list = arts.map((a) => `PMID ${a.id}\n雑誌: ${a.j}\n題名: ${a.en}${a.j === "Pediatr Blood Cancer" ? `\n抄録: ${a.abs}` : ""}`).join("\n\n");
-    const t = await ask(TRIAGE, list, TRIAGE_SCHEMA, "low");
+    let t;
+    try { t = await ask(TRIAGE, list, TRIAGE_SCHEMA, "low"); }
+    catch (e) { if (e instanceof Anthropic.APIError) { console.error(e.message); return stop(reasonOf(e)); } throw e; }
     if (!t) throw new Error("論文を選別できませんでした");
     const cat = new Map(t.picks.map((p) => [p.id, p.category]));
     const picks = arts.filter((a) => cat.has(a.id));
     for (const a of arts) if (!cat.has(a.id)) seen[a.id] = today;
     for (const a of picks.slice(0, MAX_NEW)) {
-      const p = await explain(a);
+      let p;
+      try { p = await explain(a); }
+      catch (e) { if (!(e instanceof Anthropic.APIError)) throw e; console.error(e.message); halted = reasonOf(e); break; } // 作成済みの分は保存する
       seen[a.id] = today;
       if (!p) { console.warn(`解説を作れませんでした: ${a.id}`); continue; }
       if (cat.get(a.id) === "know") p.k = 1;
@@ -157,12 +172,7 @@ export async function main() {
   for (const i in seen) if (seen[i] < limit) delete seen[i];
   fs.writeFileSync(PAPERS, JSON.stringify(db, null, 1) + "\n"); fs.writeFileSync(SEEN, JSON.stringify(seen, null, 1) + "\n");
   console.log(`${added.length}本を追加。使用量: 入力${spent.input} / 出力${spent.output}トークン、約$${(spent.input * 4e-6 + spent.output * 20e-6).toFixed(3)}`);
-  if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `ids=${JSON.stringify(added.map((p) => p.id))}\n`);
+  output("ids", JSON.stringify(added.map((p) => p.id)));
+  if (halted) stop(halted);
 }
-if (process.argv[1]?.endsWith("update.mjs")) main().catch((e) => {
-  if (e instanceof Anthropic.AuthenticationError) console.error("Claude APIの鍵が正しくありません。");
-  else if (e instanceof Anthropic.RateLimitError) console.error("Claude APIの利用上限に達しました。次回の実行で再開します。");
-  else if (e instanceof Anthropic.APIError) console.error(`Claude APIのエラー ${e.status}: ${e.message}`);
-  else console.error(e);
-  process.exit(1);
-});
+if (process.argv[1]?.endsWith("update.mjs")) main().catch((e) => { console.error(e); process.exit(1); });
