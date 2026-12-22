@@ -1,0 +1,76 @@
+name: 論文の更新と公開
+on:
+  schedule:
+    - cron: "17 21 * * *" # 日本時間 6:17（混雑で遅れることがある）
+  workflow_dispatch:
+    inputs:
+      test:
+        description: 通知テストだけを行う
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: aijc
+  cancel-in-progress: false
+jobs:
+  update:
+    if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && !inputs.test)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    outputs:
+      ids: ${{ steps.run.outputs.ids }}
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main }
+      - uses: actions/setup-node@v5
+        with: { node-version: 24 }
+      - run: npm ci --ignore-scripts
+      - id: run
+        run: node scripts/update.mjs
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/papers.json data/seen.json
+          git commit -m "論文を更新" && git push
+  deploy:
+    needs: update
+    if: always() && needs.update.result != 'failure' && needs.update.result != 'cancelled' && !(github.event_name == 'workflow_dispatch' && inputs.test)
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main }
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with: { path: site }
+      - id: d
+        uses: actions/deploy-pages@v4
+  notify:
+    needs: [update, deploy]
+    if: always() && ((github.event_name == 'workflow_dispatch' && inputs.test) || (needs.update.result == 'success' && needs.deploy.result == 'success'))
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main }
+      - uses: actions/setup-node@v5
+        with: { node-version: 24 }
+      - run: npm ci --ignore-scripts
+      - run: node scripts/notify.mjs
+        env:
+          NEW_IDS: ${{ needs.update.outputs.ids }}
+          TEST: ${{ inputs.test }}
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          PUSH_SUBSCRIPTION: ${{ secrets.PUSH_SUBSCRIPTION }}
