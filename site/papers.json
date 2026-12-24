@@ -1,6 +1,291 @@
 {
- "updated": "2026-12-22T22:25:45.650Z",
+ "updated": "2026-12-24T01:29:07.962Z",
  "papers": [
+  {
+   "id": "43231651",
+   "j": "Blood",
+   "d": "2026-12-23",
+   "en": "Integrating response and genetics to reduce treatment among patients with ETV6::RUNX1 or high hyperdiploid ALL",
+   "au": "Moorman AV, et al.",
+   "a": "2026-12-24",
+   "tag": "ALL",
+   "ja": "ETV6::RUNX1・高二倍体ALL、中間MRDなら標準治療で同等の成績",
+   "one": "予後良好な遺伝子型では、中間MRDでも治療強化なしで成績は同等で、毒性は少なかった。",
+   "s": [
+    "ALLのリスク層別化では、遺伝子型を問わず一律のMRD閾値を使うことが多い。しかしETV6::RUNX1と高二倍体(HeH)は、寛解導入終了時(EOI)のMRDが中間域でも予後良好とされる。",
+    "UKALL2011に登録されたETV6::RUNX1 487例とHeH 680例を解析した。試験途中の改訂で中間MRD(0.005%以上0.1%未満)例の導入後治療を増強から標準に変更し、両治療群の成績を非ランダム化で比較した。",
+    "中間MRDの336例で、標準治療群(162例)と増強治療群(174例)の5年再発率は11%対11%、EFSは87%対88%、OSは98%対96%と同程度だった。重篤な有害事象は25%対42%(P=0.02)、重度の有害事象は48%対78%(P<0.001)で、標準治療群で少なかった。MRD 0.1%以上の例は、治療を強化しても成績が劣った。",
+    "ETV6::RUNX1またはHeHで中間MRDの例は、生存を損なわずに標準強度の化学療法で治療でき、毒性も少ないと著者らは結論している。"
+   ],
+   "mean": "この2つの遺伝子型では、EOIのMRDが0.1%未満なら導入後治療の増強を避けるという選択を支持する。遺伝子型別にMRD閾値を設ける層別化の根拠にもなる。",
+   "w": "非ランダム化比較であり、治療時期の違いや交絡の影響を否定できず、有意差がないことは同等性の証明ではない。MRDはIg/TCRの定量PCRによる値で、他の測定法、他の遺伝子型、MRD 0.1%以上の例にはそのまま当てはめられない。",
+   "c": [
+    [
+     "are typically applied across",
+     "~全体に一律に適用されることが多い",
+     "be typically applied across ~",
+     "The same dose reductions are typically applied across all age groups."
+    ],
+    [
+     "Based on evidence from",
+     "~から得られたエビデンスに基づいて",
+     "based on evidence from ~",
+     "Based on evidence from our previous trial, we omitted cranial irradiation."
+    ],
+    [
+     "outcomes were similar between",
+     "転帰は~と…の間で同程度だった",
+     "outcomes be similar between ~ and ...",
+     "Outcomes were similar between matched sibling and unrelated donor transplants."
+    ],
+    [
+     "Results were consistent across",
+     "結果は~を通じて一貫していた",
+     "results be consistent across ~",
+     "Results were consistent across all participating centers."
+    ],
+    [
+     "was associated with significantly reduced",
+     "~の有意な減少と関連していた",
+     "be associated with significantly reduced ~",
+     "Antifungal prophylaxis was associated with significantly reduced infection rates."
+    ],
+    [
+     "without compromising survival",
+     "生存を損なうことなく",
+     "without compromising ~",
+     "We hope to lower the anthracycline dose without compromising survival."
+    ]
+   ]
+  },
+  {
+   "id": "43231650",
+   "j": "Blood",
+   "d": "2026-12-23",
+   "en": "Liver-targeted nanoparticle delivery of bioorthogonally labeled induced regulatory T cells treats acute GvHD",
+   "au": "Hyun H, et al.",
+   "a": "2026-12-24",
+   "tag": "移植",
+   "ja": "肝臓標的化ナノ粒子でiTregを肝に集積させ急性GVHDを抑制:マウス研究",
+   "one": "肝臓に集めたiTregは、マウスの急性GVHDで全身投与より生存を改善した。",
+   "s": [
+    "iTregは急性GVHDを抑えるが、発症後に投与すると体内で長く残らず、表現型も不安定になる。著者らは、免疫抑制的な環境をもつ肝臓にiTregを届ければ機能が高まると仮説を立てた。",
+    "ガラクトースで修飾した脂質被覆ナノ粒子を使い、ASGPRを介して肝細胞にアジド基を導入した。そこにDBCOを付けたiTregを生体直交反応で結合させ、2種類の急性GVHDマウスモデルで評価した。",
+    "iTregの肝集積が増え、Foxp3の安定性が高まり、IFN-γ産生は低下した。生存は予防投与でも治療投与でも、iTregの全身投与より有意に改善した。GVL効果は失われなかった。",
+    "肝臓を標的としたiTregの送達は、マウスでGVL効果を保ちながら急性GVHDの転帰を改善した。"
+   ],
+   "mean": "発症後の投与でも効果を示した点は、iTreg療法の弱点を補う手がかりになる。ただし前臨床段階であり、現時点で診療を変える根拠にはならない。",
+   "w": "マウスの結果であり、ヒトや小児での有効性と安全性は示されていない。抄録には生存率などの具体的な数値や、肝毒性、感染症に関する記載がない。",
+   "c": [
+    [
+     "is a major complication after",
+     "~後の主要な合併症である",
+     "be a major complication after ~",
+     "Viral infection is a major complication after cord blood transplantation in children."
+    ],
+    [
+     "with limited therapeutic options",
+     "治療選択肢が限られた",
+     "with limited therapeutic options",
+     "We treated a child with a second relapse and with limited therapeutic options."
+    ],
+    [
+     "is limited by poor persistence",
+     "~の持続性の乏しさによって制限される",
+     "be limited by poor ~",
+     "The benefit of oral maintenance therapy is limited by poor adherence in adolescents."
+    ],
+    [
+     "significantly improved survival in",
+     "~において生存を有意に改善する",
+     "significantly improve survival in ~",
+     "The new regimen significantly improved survival in infants with high-risk disease."
+    ],
+    [
+     "in both prophylactic and therapeutic settings",
+     "予防と治療の両方の場面で",
+     "in both ~ and ~ settings",
+     "This antifungal drug is used in both prophylactic and therapeutic settings."
+    ],
+    [
+     "highlighting the potential of this approach",
+     "~の可能性を強調している",
+     "highlight the potential of ~",
+     "These responses highlight the potential of early intervention in children with residual disease."
+    ]
+   ]
+  },
+  {
+   "id": "43231648",
+   "j": "Blood",
+   "d": "2026-12-23",
+   "en": "Title: CD4-derived IL-2 counteracts rapamycin-mediated suppression of alloreactive CD8 effector program",
+   "au": "Jang Y, et al.",
+   "a": "2026-12-24",
+   "tag": "移植",
+   "ja": "CD4由来IL-2がラパマイシンのCD8エフェクター抑制を打ち消す",
+   "one": "ラパマイシン下でもCD4由来IL-2が同種反応性CD8のエフェクター分化を支える。",
+   "s": [
+    "ラパマイシンはmTOR阻害薬としてGVHD制御に使われるが、効果は一定せず、その免疫学的機序は十分に分かっていない。著者らは以前、同種反応性CD8 T細胞がTCF1+前駆細胞とTim-3+終末エフェクターに分かれることを示した。",
+    "急性GVHDの実験モデルで、ラパマイシンがCD8 T細胞の分化に与える影響をドナーCD4 T細胞の有無で比べた。単一細胞トランスクリプトーム解析で候補シグナルを探し、IL-2の中和とIL-2欠損CD4 T細胞の移入で検証した。",
+    "精製CD8 T細胞のみの移入では、ラパマイシンは終末エフェクター分化を強く抑えた。ドナーCD4 T細胞があると、逆にTh1分化が高まり、mTOR阻害の継続下でもCD8エフェクター形成は完全に回復した。IL-2の中和やIL-2欠損CD4 T細胞の移入では、この回復が失われた（抄録に具体的な数値の記載はない）。",
+    "ラパマイシンはCD4ヘルプがなければCD8のエフェクター分化を抑えるが、CD4 Th1由来のIL-2がその抑制を代償する。"
+   ],
+   "mean": "ラパマイシンのGVHD抑制効果が限られる理由を説明しうる機序である。mTOR阻害にヘルパーサイトカイン経路の調節を組み合わせる戦略の根拠になりうるが、現時点で診療を変えるデータではない。",
+   "w": "実験モデルの研究であり、抄録には患者や小児のデータ、動物種、用量、効果量、生存への影響の記載がない。IL-2を標的とする併用療法の有効性や安全性、GVL効果への影響も抄録からは分からない。",
+   "c": [
+    [
+     "remains a major barrier to",
+     "依然として~の大きな障壁である",
+     "remain a major barrier to ~",
+     "Late diagnosis remains a major barrier to timely treatment in many regions."
+    ],
+    [
+     "are not fully understood",
+     "十分には解明されていない",
+     "be not fully understood",
+     "The causes of late relapse in these children are not fully understood."
+    ],
+    [
+     "in the presence of",
+     "~の存在下で、~がある場合に",
+     "in the presence of ~",
+     "In the presence of active infection, we usually delay conditioning."
+    ],
+    [
+     "did not simply suppress",
+     "単に~を抑制しただけではなかった",
+     "do not simply suppress ~",
+     "The drug did not simply suppress inflammation; it also changed marrow recovery."
+    ],
+    [
+     "offers an explanation for",
+     "~を説明する手がかりとなる",
+     "offer an explanation for ~",
+     "Poor adherence offers an explanation for the higher relapse rate in adolescents."
+    ],
+    [
+     "These findings demonstrate that",
+     "これらの知見は~ということを示している",
+     "these findings demonstrate that ~",
+     "These findings demonstrate that early MRD monitoring is feasible in infants."
+    ]
+   ]
+  },
+  {
+   "id": "43179223",
+   "j": "Blood",
+   "d": "2026-12-12",
+   "en": "Enhanced Metabolic Fitness and Improved Tumor Control in TRAC-Disrupted CD19 CAR T Cells after Tumor Rechallenge",
+   "au": "Dai Z, et al.",
+   "a": "2026-12-24",
+   "tag": "CAR-T",
+   "ja": "TRAC欠損CD19 CAR-Tは代謝能が高く再曝露後の腫瘍制御が改善",
+   "one": "TRAC欠損はGVHD軽減に加え、CAR-Tの代謝能と再曝露後の腫瘍制御の改善を伴った。",
+   "s": [
+    "TRAC遺伝子座の破壊は、同種CAR-T細胞の同種反応性を抑える確立した手法である。しかし、細胞の状態や機能への広い影響は不明だった。",
+    "マウスとヒトのCD19 CAR-T細胞でTRAC欠損の影響を調べた。代謝・RNA・クロマチン・リン酸化蛋白の解析と阻害薬実験に加え、リンパ腫再接種、同種造血細胞移植、ヒト異種移植の各モデルで機能を評価した。",
+    "TRAC欠損でミトコンドリア量、膜電位、予備呼吸能が増加し、MitoSOXで検出されるスーパーオキシドは増えなかった。反復抗原曝露後の腫瘍制御は、in vitroと免疫能を保つリンパ腫再接種モデルで改善した。移植モデルと異種移植モデルでは、抗腫瘍活性を保ちつつ同種反応性とGVHDの重症度が低下した。",
+    "TRAC欠損はGVHD予防にとどまらない代謝・機能面の変化をもたらし、同種CAR-T製品の設計で考慮に値する。"
+   ],
+   "mean": "同種CAR-TにおけるTRAC欠損が、GVHD対策だけでなく細胞の機能にも関わる可能性を示す。ルキソリチニブはTRAC欠損CAR-Tの代謝指標、サイトカイン産生、細胞傷害の相対的優位性を低下させており、併用の影響は今後の検討課題である。",
+   "w": "細胞実験とマウスモデルの前臨床研究であり、患者での有効性や安全性は示されていない。JAK-STAT3/5の関与は支持されるが因果経路の全体は未確立で、抄録には効果量の数値や小児に関する記載もない。",
+   "c": [
+    [
+     "is an established strategy to",
+     "~するための確立した戦略である",
+     "be an established strategy to ~",
+     "Risk-adapted therapy is an established strategy to reduce late effects in children with ALL."
+    ],
+    [
+     "its broader effects on",
+     "~へのより広い影響",
+     "one's broader effects on ~",
+     "The drug clears blasts rapidly, but its broader effects on immune recovery are unknown."
+    ],
+    [
+     "remain unclear",
+     "不明なままである",
+     "remain unclear",
+     "The optimal timing and dose of prophylaxis remain unclear in infants."
+    ],
+    [
+     "produced less consistent effects",
+     "一貫性の低い効果を示す",
+     "produce less consistent effects",
+     "The second inhibitor produced less consistent effects across our patient-derived samples."
+    ],
+    [
+     "supporting a contribution of",
+     "~の関与を支持する",
+     "support a contribution of ~",
+     "Relapse was more common in this subgroup, supporting a contribution of germline variants."
+    ],
+    [
+     "support their consideration in",
+     "~でそれらを考慮することを支持する",
+     "support one's consideration in ~",
+     "These biomarkers predicted early relapse, and our data support their consideration in future pediatric trials."
+    ]
+   ]
+  },
+  {
+   "id": "43191479",
+   "j": "Pediatr Blood Cancer",
+   "d": "2026-12-15",
+   "en": "Lost in Classification: The Need for a Specific ICD-O Code for Immature Teratoma-Lessons From Children's Oncology Group APEC14B1",
+   "au": "Prior D, et al.",
+   "a": "2026-12-24",
+   "tag": "胚細胞腫瘍",
+   "ja": "未熟奇形腫に固有のICD-Oコードが必要：COG APEC14B1からの教訓",
+   "one": "奇形腫関連コードの387例中、純粋な未熟奇形腫の基準を満たしたのは11例のみ",
+   "s": [
+    "未熟奇形腫（IT）はまれな小児胚細胞腫瘍で、研究が乏しく未解決の課題が多い。全国規模の登録は有用な研究資源となりうるが、ITには独立したICD-Oコードがない。",
+    "COGのProject:EveryChild（APEC14B1）登録を調査した。現行のICD-Oコードで卵巣の純粋なITを同定できるかを、患者ごとの詳細な確認により検討した。",
+    "奇形腫関連のICD-Oコードが付いた患者は387例であった。詳細な確認の結果、純粋なITの組み入れ基準を満たしたのは11例のみであった。",
+    "専用コードなしにITを研究することは難しく、IT固有のICD-Oコードが必要であると著者らは述べている。"
+   ],
+   "mean": "現行のICD-Oコードだけで登録データからITを抽出した研究は、他の奇形腫関連腫瘍が混在している可能性を念頭に読む必要がある。登録研究では、症例ごとの詳細な確認が重要となる。",
+   "w": "分類コードの問題を扱った報告であり、ITの治療成績や予後は抄録に示されていない。対象は卵巣の純粋なITで、卵巣外の症例や成人には直接当てはめられず、除外理由の内訳も抄録からは分からない。",
+   "c": [
+    [
+     "several important unanswered questions",
+     "いくつかの重要な未解決の問い",
+     "several important unanswered questions",
+     "There are still several important unanswered questions about the optimal timing of transplant."
+    ],
+    [
+     "would be a valuable resource to study",
+     "~を研究するための貴重な資源となる",
+     "be a valuable resource to study ~",
+     "Our biobank could be a valuable resource to study relapse in infant leukemia."
+    ],
+    [
+     "compare outcomes between children and adults",
+     "AとBの間で転帰を比較する",
+     "compare outcomes between A and B",
+     "We compared outcomes between patients with early relapse and those with late relapse."
+    ],
+    [
+     "met inclusion criteria for",
+     "~の組み入れ基準を満たす",
+     "meet inclusion criteria for ~",
+     "Only 20 patients met inclusion criteria for the final analysis."
+    ],
+    [
+     "highlights the challenges in studying",
+     "~を研究する難しさを浮き彫りにする",
+     "highlight the challenges in studying ~",
+     "This report highlights the challenges in studying late effects after childhood cancer."
+    ],
+    [
+     "underscores the need for",
+     "~の必要性を強く示す",
+     "underscore the need for ~",
+     "The high rate of infection underscores the need for better supportive care."
+    ]
+   ]
+  },
   {
    "id": "43204498",
    "j": "Blood",
