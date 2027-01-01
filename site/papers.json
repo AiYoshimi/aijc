@@ -1,6 +1,63 @@
 {
- "updated": "2026-12-31T01:43:16.215Z",
+ "updated": "2027-01-01T01:55:17.540Z",
  "papers": [
+  {
+   "id": "43261646",
+   "j": "Pediatr Blood Cancer",
+   "d": "2026-12-31",
+   "en": "Assessing Late Effects of Advanced External Beam Radiotherapy in Paediatric Oncology: A Call for Joining or Collaborating With the European 'HARMONIC-RT' Registry",
+   "au": "Journy N, et al.",
+   "a": "2027-01-01",
+   "tag": "晩期合併症",
+   "ja": "小児の最新外部照射の晩期影響を追う欧州レジストリHARMONIC-RT",
+   "one": "欧州4か国5施設の2403例を登録。晩期影響の評価はこれからで、参加施設を募っている。",
+   "s": [
+    "最新の外部照射による晩期影響のエビデンスは乏しい。HARMONIC-RTは、欧州で治療された小児患者を登録・追跡し、後ろ向きおよび前向きコホート研究を支える基盤である。",
+    "2000〜2031年に、初発腫瘍に対する初回の外部照射を22歳未満で受けた患者が対象である。DICOM-RTを含む照射情報、手術、全身治療、交絡・修飾因子、その後のがんや重篤な健康障害を収集し、治療施設と公的登録などとの連結により2041年まで追跡する計画である。",
+    "2026年6月までにベルギー、デンマーク、フランス、ドイツの5施設から2403例を登録した。初回照射時10歳未満が61.3%、中枢神経系腫瘍が53.1%で、陽子線は62.8%、光子線は37.4%、電子線は4.9%に使われた。強度変調技術の使用は光子線治療の49.6%、陽子線治療の66.3%で、追跡期間の中央値は2.8年である。",
+    "欧州初の多国間小児先進外部照射レジストリであり、著者らは他施設に参加または同じ基盤の自施設への導入を呼びかけている。"
+   ],
+   "mean": "現時点で診療を変えるデータではない。線量情報と長期転帰を結びつけた解析が進めば、患者選択や照射法の最適化に役立つ可能性がある。",
+   "w": "登録状況の報告であり、晩期影響の発生率や陽子線と光子線の比較結果は抄録に示されていない。追跡期間の中央値は2.8年と短く、4か国5施設の集団で陽子線例が多いため、一般化にも注意が要る。",
+   "c": [
+    [
+     "Evidence regarding late effects",
+     "〜に関するエビデンス",
+     "evidence regarding ~",
+     "Evidence regarding long-term cardiac outcomes in infants remains limited."
+    ],
+    [
+     "Detailed information is collected on",
+     "〜について詳細な情報を収集する",
+     "collect detailed information on ~",
+     "We collected detailed information on prior chemotherapy and infections."
+    ],
+    [
+     "Long-term follow-up is planned until",
+     "〜まで長期追跡を予定している",
+     "long-term follow-up is planned until ~",
+     "Long-term follow-up is planned until all survivors reach adulthood."
+    ],
+    [
+     "could generate high-quality evidence to support",
+     "〜を裏づける質の高いエビデンスを生み出す",
+     "generate high-quality evidence to support ~",
+     "This trial could generate high-quality evidence to support treatment de-escalation."
+    ],
+    [
+     "encourage other centres to join",
+     "…に〜するよう呼びかける",
+     "encourage ~ to do",
+     "We encourage all families to attend the survivorship clinic."
+    ],
+    [
+     "thereby facilitating data collection",
+     "それによって〜を容易にする",
+     "thereby facilitating ~",
+     "Samples are stored centrally, thereby facilitating future genomic studies."
+    ]
+   ]
+  },
   {
    "id": "43231651",
    "j": "Blood",
