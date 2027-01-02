@@ -1,6 +1,235 @@
 {
- "updated": "2027-01-01T01:55:17.540Z",
+ "updated": "2027-01-02T01:59:49.779Z",
  "papers": [
+  {
+   "id": "43265429",
+   "j": "Blood",
+   "d": "2027-01-01",
+   "en": "CD180 defines a chemoresistant population during treatment and relapse in KMT2A-rearranged acute myeloid leukemia",
+   "au": "Eltoukhy MMY, et al.",
+   "a": "2027-01-02",
+   "tag": "AML",
+   "ja": "KMT2A再構成AMLの化学療法抵抗性集団を示すCD180",
+   "one": "CD180陽性・CD34陰性の芽球は寛解導入後も残り、再発時に増える。",
+   "s": [
+    "小児AMLでは再発と化学療法抵抗性が大きな課題である。KMT2A再構成例ではCD34などの従来マーカーがしばしば陰性で、治療後に残る細胞の実体がよく分かっていない。",
+    "KMT2A再構成小児AML、非KMT2A小児AML、成人AMLをスペクトラルフローサイトメトリー、単一細胞トランスクリプトーム、ATAC-seq、ChIP-seqで解析した。MyeChild 01の治療を受けた小児の診断時・1コース後・再発時の骨髄を対応させて追跡し、CD180のノックアウト、強制発現、異種移植で機能を調べた。",
+    "CD180はKMT2A再構成AMLの芽球に高発現し、正常造血幹・前駆細胞にはほぼなかった。CD34、CD123、CD117、CD45RA、CD244の陽性芽球はそれぞれ10%未満だった。CD180陽性芽球は寛解導入後も残存して再発時に増加し、CD180高発現細胞はシタラビンに抵抗性で、ノックアウトにより抵抗性と静止期性が低下した。",
+    "CD180はKMT2A再構成AMLで治療中に残存し再発時に増えるCD34陰性の抵抗性集団を示し、治療標的の候補となる。"
+   ],
+   "mean": "CD34に頼りにくいKMT2A再構成AMLで、CD180は残存細胞を捉えるマーカーの候補となる。CD180はKMT2A::MLLT3の転写標的で、メニン阻害薬とBET阻害薬で発現が下がるため、MRD評価に使う場合はこの影響の検証が要る。",
+   "w": "前臨床と検体解析の研究であり、CD180によるMRD判定の予後予測能やCD180標的治療の臨床効果は抄録に示されていない。症例数の記載もなく、融合複合体による制御はKMT2A::MLLT3での所見で、他の融合型に当てはまるかは抄録からは分からない。",
+   "c": [
+    [
+     "remain major challenges in",
+     "~における大きな課題であり続ける",
+     "remain major challenges in ~",
+     "Infection and late effects remain major challenges in pediatric transplantation."
+    ],
+    [
+     "are poorly defined",
+     "十分に明らかになっていない",
+     "be poorly defined",
+     "The risk factors for late relapse are poorly defined in this age group."
+    ],
+    [
+     "near absent on",
+     "~にはほとんど認められない",
+     "be near absent on ~",
+     "The target antigen was near absent on normal T cells."
+    ],
+    [
+     "persisted through induction",
+     "~を通じて残存する",
+     "persist through ~",
+     "In two patients, the leukemic clone persisted through consolidation."
+    ],
+    [
+     "expanded at relapse",
+     "再発時に増加する",
+     "expand at relapse",
+     "A minor subclone at diagnosis expanded at relapse."
+    ],
+    [
+     "is a candidate target in",
+     "~における標的候補である",
+     "be a candidate target in ~",
+     "This surface protein is a candidate target in high-risk neuroblastoma."
+    ]
+   ]
+  },
+  {
+   "id": "43265428",
+   "j": "Blood",
+   "d": "2027-01-01",
+   "en": "Banked Allogeneic CD30.CAR-Modified EBV-Specific T Cells Safely Induce Complete Remissions in CD30+ Lymphoma Patients",
+   "au": "Quach DH, et al.",
+   "a": "2027-01-02",
+   "tag": "リンパ腫",
+   "ja": "CD30陽性リンパ腫への既製同種CD30.CAR-EBV特異的T細胞",
+   "one": "奏効率77%でGVHDもわずかだが、1年PFSは15.4%で持続性が課題である",
+   "s": [
+    "同種CAR-T細胞は治療を届けやすくするが、GVHDと拒絶が障壁となる。同種反応性の低いEBV特異的T細胞に、活性化した同種反応性T細胞とリンパ腫の両方を認識するCD30.CARを組み合わせれば、安全で有効だと著者らは考えた。",
+    "健常ドナー由来の7製剤からなる細胞バンクを作製した。濃厚な前治療歴のある再発・難治性CD30陽性リンパ腫23例に、リンパ球除去化学療法後、用量を漸増して投与し、安全性と毒性を主要評価項目とした。",
+    "HLAは部分一致にとどまったが、用量制限毒性はなく、免疫エフェクター関連毒性とGVHDはわずかだった。全奏効率は77%、完全奏効は46%で、1年無増悪生存率は15.4%、1年全生存率は91.1%だった。CAR-EBV特異的T細胞は投与後2週までに低値または検出不能となり、画像上の完全奏効後に進行した例でも残存病変が検出されていた。",
+    "既製の同種CAR-T細胞として安全性と抗リンパ腫活性の概念実証が得られたが、T細胞の短い持続と残存腫瘍が寛解維持の障壁である。"
+   ],
+   "mean": "患者ごとの製造を待たずに使える同種CAR-T細胞の候補となりうる。ただし寛解の持続は限られ、現時点では地固め療法や持続性の改善を含めた検討が必要な段階と考えられる。",
+   "w": "対照群のない23例の用量漸増試験であり、有効性は副次評価項目で、既存治療との優劣は判断できない。抄録には年齢構成、組織型の内訳、用量別の成績の記載がなく、小児にそのまま当てはめることはできない。",
+   "c": [
+    [
+     "are limited by",
+     "~によって制約される",
+     "be limited by ~",
+     "Our findings are limited by the small number of infants in the cohort."
+    ],
+    [
+     "we hypothesized that",
+     "~という仮説を立てた",
+     "hypothesize that ~",
+     "We hypothesized that early MRD clearance would predict better survival in children with ALL."
+    ],
+    [
+     "were well tolerated",
+     "忍容性が良好である",
+     "be well tolerated",
+     "The oral doses were well tolerated, even in children under two years of age."
+    ],
+    [
+     "with no dose-limiting toxicities",
+     "用量制限毒性を認めずに",
+     "with no dose-limiting toxicities",
+     "Six children completed the first cycle with no dose-limiting toxicities."
+    ],
+    [
+     "provide clinical proof-of-concept for",
+     "~の臨床的な概念実証となる",
+     "provide clinical proof-of-concept for ~",
+     "These early responses provide clinical proof-of-concept for targeted therapy in relapsed neuroblastoma."
+    ],
+    [
+     "remain barriers to",
+     "~への障壁であり続ける",
+     "remain a barrier to ~",
+     "Late diagnosis and treatment abandonment remain barriers to cure in many countries."
+    ]
+   ]
+  },
+  {
+   "id": "43263161",
+   "j": "Lancet Haematol",
+   "d": "2027-01",
+   "en": "Do people with acute myeloid leukaemia and high-risk myelodysplastic neoplasms benefit from pretransplantation chemotherapy?",
+   "au": "Copelan EA, et al.",
+   "a": "2027-01-02",
+   "tag": "移植",
+   "ja": "AML・高リスクMDSの移植前化学療法に利益はあるか",
+   "one": "移植前化学療法のルーチン実施が再発を減らすという確証は乏しく、再考を促す論考である。",
+   "s": [
+    "移植予定のAML・高リスクMDSでは、移植前化学療法が慣例となっている。組織学的完全寛解、特にMRD陰性で移植した例の再発が少ないという報告が根拠である。",
+    "既存の概念的・実験的・臨床的データをもとに論じた論考である。臨床データには大規模後方視的研究、観察データベース、前向きランダム化比較試験1件を含む。",
+    "移植前化学療法のルーチン実施が移植後の累積再発率を下げることは、説得力をもって示されていない。一方で、死亡を含む重篤な有害事象、入院、高額な費用を伴う。寛解などの目標に届かず、移植に進めない患者が出る可能性もある。抄録に具体的な数値の記載はない。",
+    "著者らは、移植予定例に移植前化学療法をルーチンで行う方針の再考を強く求めている。"
+   ],
+   "mean": "寛解やMRD陰性で移植した例の成績が良いことと、そのための化学療法が再発を減らすことは別の問題である。移植前治療の目的と害を症例ごとに見直す契機となる。",
+   "w": "著者の見解を示す論考であり、抄録には文献の選択方法も効果量も記載がない。小児への言及もなく、小児診療にそのまま当てはめることはできない。",
+   "c": [
+    [
+     "is based on the reported",
+     "報告されている~に基づく",
+     "be based on the reported ~",
+     "Our monitoring plan is based on the reported risk of late cardiac toxicity."
+    ],
+    [
+     "is associated with severe adverse events",
+     "重篤な有害事象を伴う",
+     "be associated with severe adverse events",
+     "Reinduction is associated with severe adverse events in heavily pretreated children."
+    ],
+    [
+     "do not appear to support",
+     "~を支持しないようである",
+     "do not appear to support ~",
+     "Our data do not appear to support routine surveillance imaging in this group."
+    ],
+    [
+     "do not convincingly show that",
+     "~であることを説得力をもって示してはいない",
+     "do not convincingly show that ~",
+     "These results do not convincingly show that a higher dose improves survival."
+    ],
+    [
+     "routine administration of",
+     "~のルーチン投与",
+     "routine administration of ~",
+     "We do not recommend routine administration of prophylactic antibiotics in all patients."
+    ],
+    [
+     "We urge reconsidering this approach",
+     "~の再考を強く求める",
+     "urge reconsidering ~",
+     "We urge reconsidering the use of cranial irradiation in young children."
+    ]
+   ],
+   "k": 1
+  },
+  {
+   "id": "43263160",
+   "j": "Lancet Haematol",
+   "d": "2027-01",
+   "en": "Sickle cell disease trials redefined: towards unified clinical endpoints through an international consensus",
+   "au": "Yassin M, et al.",
+   "a": "2027-01-02",
+   "tag": "鎌状赤血球症",
+   "ja": "鎌状赤血球症の臨床試験エンドポイント統一へ、国際専門家が合意勧告",
+   "one": "VOPCは急性疼痛発作のみ、VOEpは疼痛以外の合併症と呼び分け、試験の評価項目の標準化を提案した。",
+   "s": [
+    "鎌状赤血球症の試験では、エンドポイントの選択がばらつき、代替マーカーへの依存も大きい。特に血管閉塞性合併症は統一された定義がなく、意味のある治療効果を示しにくい。",
+    "中東と米国の血液内科医6人の運営委員会と、各地域を代表する専門家9人の国際パネルが参加した。2019年1月1日〜2025年4月30日に発表された研究の文献レビューの後、修正デルファイ法を遠隔で2ラウンド行った。",
+    "VOPCは急性疼痛発作に限定し、急性胸部症候群、肝・脾のsequestration、持続勃起症などの非疼痛性合併症はVOEpと呼ぶことを提案した。適格基準はVOPCまたはVOEpが年2回以上12回以下とした。疼痛の評価項目にはこれらの頻度と身体機能を含め、溶血はビリルビン、LDH、ASTを用いて再定義するとした。",
+    "用語、適格基準、評価項目の統一により、試験デザインの強化、試験間の比較可能性と有効性検出力の向上を目指す勧告である。"
+   ],
+   "mean": "試験の結果を読む際に、疼痛発作と非疼痛性合併症のどちらを数えたかを確認する視点になる。今後の試験計画や規制当局による評価の共通基盤となりうる。",
+   "w": "専門家の合意であり、勧告の採用で試験の質や治療開発が改善するかは検証されていない。パネルは少人数で、抄録には合意率の記載がなく、小児に特化した勧告や患者の参加にも触れていない。",
+   "c": [
+    [
+     "is complicated by variability in",
+     "〜のばらつきによって難しくなる",
+     "be complicated by variability in ~",
+     "Comparison of MRD results is complicated by variability in assay sensitivity."
+    ],
+    [
+     "a lack of universally accepted definitions",
+     "広く受け入れられた〜の欠如",
+     "a lack of universally accepted ~",
+     "A lack of universally accepted criteria makes it hard to compare late effects across cohorts."
+    ],
+    [
+     "reserving the term",
+     "〜という用語を…に限って使う",
+     "reserve the term ~ for ...",
+     "We reserve the term refractory disease for patients who never achieved remission."
+    ],
+    [
+     "enhance cross-trial comparability",
+     "試験間の比較可能性を高める",
+     "enhance cross-trial comparability",
+     "Shared response criteria would enhance cross-trial comparability in pediatric lymphoma."
+    ],
+    [
+     "improve the ability to detect",
+     "〜を検出する力を高める",
+     "improve the ability to detect ~",
+     "Longer follow-up may improve the ability to detect late cardiac toxicity."
+    ],
+    [
+     "These recommendations aim to",
+     "これらの勧告は〜することを目的とする",
+     "these recommendations aim to ~",
+     "These recommendations aim to reduce infections in children receiving intensive chemotherapy."
+    ]
+   ]
+  },
   {
    "id": "43261646",
    "j": "Pediatr Blood Cancer",
